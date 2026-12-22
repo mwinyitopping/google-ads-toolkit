@@ -53,7 +53,7 @@ Too few conversions to get a baseline? Check tracking, budget, keyword reach and
 Rules:
 - Since 17 August 2026, a campaign with a target that is limited by budget aims closer to the target instead of beating it [Google]. A loose target on a limited budget now costs efficiency. Google's advice for keeping current performance: set the target to the actual CPA or ROAS of the previous month, without the conversion delay period.
 - With a target, keep the budget comfortably above spend. If the budget is fixed and cannot move, either set the target you truly want or drop the target.
-- Google sets no limit on how often or how far a target can change, and a change does not start the Learning status [Google]. Large changes can cause a cycle or two of volatility [Google]. Make one change per conversion cycle, so the effect can be read [House].
+- Google sets no limit on how often or how far a target can change, and a change does not start the Learning status [Google]. Performance can take 1 to 2 conversion cycles to settle at the new goal [Google]. Make one change per conversion cycle, so the effect can be read [House].
 - Budget steps: 20% or less, and 15% or less for Demand Gen. Google's pages disagree on whether larger budget changes disturb learning. This is the cautious reading.
 - Use the bid simulator before choosing a number.
 

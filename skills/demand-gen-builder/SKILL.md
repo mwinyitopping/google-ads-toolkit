@@ -46,7 +46,7 @@ Google blocks campaigns under 5 USD a day [Google]. That is a technical floor, n
 | Ecommerce with real values, minimum met | Target ROAS. Needs 50 conversions in 35 days with 10 in the last 7, or 100 across all Demand Gen campaigns [Google] |
 | Traffic only, no conversion data | Maximize Clicks. Do not judge sales on it |
 
-- Do not change the conversion goal in a running campaign. Start a new one [Google].
+- Avoid changing the conversion goal in a running campaign [Google]. If the goal has to change, start a new campaign [House].
 - Do not carry a Search target over. Expect a higher cost per last-click conversion.
 
 ## Step 3: Audiences
