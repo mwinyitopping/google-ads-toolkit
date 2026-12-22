@@ -1,8 +1,20 @@
 {
   "name": "google-ads-toolkit",
-  "version": "1.0.0",
-  "description": "Eight Google Ads skills: strategy, naming, audit, negatives, RSA copy, budget pacing, Smart Bidding and incrementality tests. Facts checked December 2026.",
-  "author": { "name": "Mwinyi Topping" },
+  "version": "1.1.0",
+  "description": "Sixteen Google Ads skills for B2C and B2B: strategy, conversion tracking, audiences, naming, search copy, negatives, AI Max, Performance Max, Demand Gen, Shopping, YouTube, App, bidding, pacing, audit and incrementality. Facts checked December 2026.",
+  "author": {
+    "name": "Mwinyi Topping"
+  },
   "license": "MIT",
-  "keywords": ["google-ads", "ppc", "paid-search", "marketing"]
+  "keywords": [
+    "google-ads",
+    "ppc",
+    "paid-search",
+    "marketing",
+    "performance-max",
+    "demand-gen",
+    "ai-max",
+    "b2b",
+    "b2c"
+  ]
 }

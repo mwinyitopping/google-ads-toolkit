@@ -1,7 +1,8 @@
-![Google Ads Toolkit: eight Claude skills to plan, build, run and check Google Ads](assets/banner.png)
+![Google Ads Toolkit: sixteen Claude skills to plan, build, run and check Google Ads](assets/banner.png)
 
 <p align="center">
   <a href="#the-skills">Skills</a> ·
+  <a href="#b2c-or-b2b">B2C and B2B</a> ·
   <a href="#install">Install</a> ·
   <a href="#example">Example</a> ·
   <a href="#what-changes-in-2027">2027 dates</a> ·
@@ -11,8 +12,9 @@
 
 # Google Ads Toolkit
 
-Eight skills that teach Claude to do the working parts of Google Ads: the budget split, the ad copy, the target CPA, the audit, the holdout test. Each one asks for the account's own numbers and returns something you can use, with the math shown.
+Sixteen skills that teach Claude to do the working parts of Google Ads, from the budget split to the holdout test. They cover Search, AI Max, Performance Max, Demand Gen, Shopping, YouTube and App campaigns. Each one asks for the account's own numbers and returns something you can use, with the math shown.
 
+- **For B2C and B2B.** A store, a local service and a company with a six month sales cycle get different advice, not the same template.
 - **Sourced.** Google's rules link to Google's own pages, checked in December 2026, with the changes dated 2027.
 - **Honest about opinion.** Working rules are labelled as house rules, never passed off as Google's.
 - **Safe with money.** The pacing scripts change a budget only after a person approves it.
@@ -22,9 +24,17 @@ Eight skills that teach Claude to do the working parts of Google Ads: the budget
 | Stage | Skill | Use it when you want to |
 |-|-|-|
 | **Plan** | [Strategy generator](#strategy-generator) | Plan an account from a business and a budget |
+| | [Conversion tracking planner](#conversion-tracking-planner) | Count the right things, from first click to CRM |
+| | [Audience strategy builder](#audience-strategy-builder) | Decide who to reach and who to leave out |
 | | [Naming convention builder](#naming-convention-builder) | Name campaigns so reports and scripts can read them |
 | **Build** | [RSA copy builder](#rsa-copy-builder) | Write search ads that fit Google's limits |
 | | [Negative keyword builder](#negative-keyword-builder) | Block the wrong searches without blocking buyers |
+| | [AI Max advisor](#ai-max-advisor) | Decide on AI Max, set its controls and test it |
+| | [Performance Max builder](#performance-max-builder) | Build or fix Performance Max |
+| | [Demand Gen builder](#demand-gen-builder) | Reach people who are not searching yet |
+| | [Shopping and feed optimizer](#shopping-and-feed-optimizer) | Get more from a product feed |
+| | [YouTube campaign planner](#youtube-campaign-planner) | Buy reach or views, with scripts |
+| | [App campaign planner](#app-campaign-planner) | Get users who do more than install |
 | **Run** | [Smart Bidding advisor](#smart-bidding-advisor) | Pick a bid strategy and the number to set |
 | | [Pacing monitor](#pacing-monitor) | Keep spend on a monthly target, with approval for every change |
 | **Check** | [Account audit](#account-audit) | Find what is wrong and what to fix first |
@@ -39,6 +49,22 @@ Eight skills that teach Claude to do the working parts of Google Ads: the budget
 **You get** a campaign mix, the split in dollars, conversion setup with values, ad group themes, a bidding path and a phased roadmap. It checks tracking first, and says so when the budget is too small to learn from.
 
 [Read the skill](skills/google-ads-strategy-generator/SKILL.md)
+
+#### Conversion tracking planner
+
+> **Ask:** We sell software with a 90 day sales cycle and use Salesforce. What should Google Ads optimize for?
+
+**You get** a map from click to money, which action to bid on, count and value settings, CRM import steps and a test sheet.
+
+[Read the skill](skills/conversion-tracking-planner/SKILL.md)
+
+#### Audience strategy builder
+
+> **Ask:** We have 8,000 past customers. How should we use them?
+
+**You get** a list plan, what works in each campaign type, exclusions, policy limits, and a plain statement of what Google cannot target.
+
+[Read the skill](skills/audience-strategy-builder/SKILL.md)
 
 #### Naming convention builder
 
@@ -65,6 +91,54 @@ Eight skills that teach Claude to do the working parts of Google Ads: the budget
 **You get** negatives by level and match type, ready to paste, and a check against your keywords and converting searches so a negative does not block a good customer.
 
 [Read the skill](skills/negative-keyword-builder/SKILL.md)
+
+#### AI Max advisor
+
+> **Ask:** AI Max turned itself on in our new campaign. Keep it?
+
+**You get** a decision per campaign, every control with its value, URL exclusions and text guidelines to paste, and an experiment plan.
+
+[Read the skill](skills/ai-max-advisor/SKILL.md)
+
+#### Performance Max builder
+
+> **Ask:** Our Performance Max leads are cheap but nobody buys. Fix it.
+
+**You get** a verdict on whether to run it, asset groups with text checked against the limits, search themes, exclusions, and what to look at in weeks 1, 3 and 6.
+
+[Read the skill](skills/performance-max-builder/SKILL.md) · [Asset checker](skills/performance-max-builder/scripts/check_assets.py)
+
+#### Demand Gen builder
+
+> **Ask:** We want new customers from YouTube and Discover. Budget is $9,000 a month.
+
+**You get** the budget math first, then audiences, channels, creative ideas, a ramp up plan and a fair way to measure it.
+
+[Read the skill](skills/demand-gen-builder/SKILL.md) · [Asset checker](skills/demand-gen-builder/scripts/check_assets.py)
+
+#### Shopping and feed optimizer
+
+> **Ask:** Here is our product feed. Why do half the products get no traffic?
+
+**You get** a feed check by script, new titles, labels by margin, a campaign structure and the images that miss the 2027 size rule.
+
+[Read the skill](skills/shopping-feed-optimizer/SKILL.md) · [Feed checker](skills/shopping-feed-optimizer/scripts/check_feed.py)
+
+#### YouTube campaign planner
+
+> **Ask:** Plan a YouTube launch for our new running shoe in Canada.
+
+**You get** the right campaign type, formats, reach math, video scripts with timing, and success measures agreed before launch.
+
+[Read the skill](skills/youtube-campaign-planner/SKILL.md)
+
+#### App campaign planner
+
+> **Ask:** Installs cost $3 but few people subscribe. What should we bid on?
+
+**You get** the event to bid on, the highest bid the app can afford, budgets by platform, assets and iOS measurement tasks.
+
+[Read the skill](skills/app-campaign-planner/SKILL.md) · [Asset checker](skills/app-campaign-planner/scripts/check_assets.py)
 
 ### Run
 
@@ -135,6 +209,19 @@ Permutation p-value: 0.029 from 70 group assignments
 Reading: a difference this large is unlikely from chance alone.
 ```
 
+## B2C or B2B
+
+The campaign types are the same. What counts as success is not.
+
+| | B2C | B2B |
+|-|-|-|
+| Bid on | Purchase or booking, with its value | A qualified lead or meeting from the CRM |
+| Usual problem | Sales that lose money after margin | Too few conversions to learn from |
+| Copy | Price, delivery, reviews | Who it is for, proof, a price that filters |
+| Judge after | Weeks | A full cycle of the stage you bid on |
+
+Every skill reads the same guide: [business-models.md](shared/business-models.md). It separates seven models, because a wholesaler with an online store and a software company are both B2B and need different plans.
+
 ## What changes in 2027
 
 | When | Change |
@@ -146,7 +233,7 @@ Reading: a difference this large is unlikely from chance alone.
 | February | Search campaigns lose the current Display Network spend setup |
 | Early 2027 | Financial services verification starts in the United States and Canada |
 
-The full list, with links to Google, is in [google-facts.md](shared/google-facts.md).
+The full list, with links to Google, is in [google-facts.md](shared/google-facts.md). Limits for each campaign type are in [campaign-facts.md](shared/campaign-facts.md).
 
 ## Google rule or house rule?
 
@@ -162,6 +249,7 @@ Google edits its pages often. If a decision depends on a fact and the check date
 ## Limits
 
 - The pacing scripts passed tests against simulated Google services. They have not been run in a live Google Ads account. Preview them first and start with one low risk campaign.
+- Not covered in depth: Hotel and Travel campaigns, Local Services Ads, and Display & Video 360. Standalone Display is moving into Demand Gen, so it is covered there.
 - The skills work from what you paste or upload. They do not connect to your Google Ads account.
 - This is advertising advice, not legal or compliance review.
 - Independent work, not made or endorsed by Google. Google Ads is a trademark of Google LLC.

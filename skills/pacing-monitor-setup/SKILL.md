@@ -22,6 +22,14 @@ Optional, with defaults [House]: underpacing below 85%, overpacing above 120%, c
 
 Ask about the floor. 50 is too high for small accounts and nearly meaningless in some currencies.
 
+## B2C and B2B [House]
+
+See `references/business-models.md` for the full comparison.
+
+Pacing assumes even spend through the month. That fits few businesses exactly.
+- **B2C**: weekends, paydays and sales move spend. Raise the monthly target for a sale month in advance, and expect overpacing alerts in the sale week.
+- **B2B**: low weekend spend is normal, so early in the month the pace can look low. Wait for a full week of data before raising a budget.
+
 ## How it works
 
 1. **Script 1, 7 AM hour.** Reads spend up to yesterday, compares it with the target, fills the Pending Approvals tab, sends an email. It changes nothing in Google Ads.

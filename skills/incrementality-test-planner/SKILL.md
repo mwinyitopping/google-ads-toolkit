@@ -7,7 +7,7 @@ description: Plan a test that shows whether Google Ads campaigns cause extra con
 
 Attribution shows which ads were present before a sale. It does not show whether the sale needed the ad. A controlled test does. Design one the user can run, with the decision agreed before the data comes in.
 
-Read `references/google-facts.md`, sections 10 and 11. **[Google]** marks what those pages support. **[House]** marks this skill's rules.
+Read `references/google-facts.md`, sections 10 and 11. **[Google]** marks what those pages support. **[House]** marks this skill's rules. Read `references/business-models.md` for what changes between B2C and B2B.
 
 ## Inputs
 
@@ -31,6 +31,8 @@ Helpful: sales by week and region for the last 6 months, planned promotions, con
 | Did video or Demand Gen ads cause more searches? | Search Lift | Same [Google] |
 
 Then check feasibility honestly. If the account has few conversions, few markets or a small budget, say that no test can give a clear answer. Suggest a longer test, a larger spend change, or a more frequent conversion. A weak test that reads "no lift" can kill a good campaign.
+
+**B2C** accounts often have the volume for a user-based or geo test on purchases. **B2B** accounts rarely do. For B2B, test on an earlier stage that happens in volume, such as qualified leads, use whole regions, and run through at least one full cycle of that stage [House]. If the company has under about 100 of that event a month, say that a test is unlikely to give a clear answer [House].
 
 ## Option 1: Conversion Lift based on users
 

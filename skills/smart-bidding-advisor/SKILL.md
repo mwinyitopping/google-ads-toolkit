@@ -5,7 +5,7 @@ description: Choose and steer Google Ads Smart Bidding (Maximize Conversions, Ma
 
 # Smart Bidding Advisor
 
-Tell the user which strategy to use, which lever to pull and the exact number to set, calculated from their data. Read `references/google-facts.md`, sections 3, 4, 5 and 11, for the sources behind every **[Google]** label. **[House]** marks this skill's own rules.
+Tell the user which strategy to use, which lever to pull and the exact number to set, calculated from their data. Read `references/google-facts.md`, sections 3, 4, 5 and 11, for the sources behind every **[Google]** label. **[House]** marks this skill's own rules. Read `references/business-models.md` for what changes between B2C and B2B.
 
 If a [House] rule conflicts with Google, Google wins. If two Google pages conflict, say so and use the cautious reading. Section 11 lists the known conflicts.
 
@@ -118,6 +118,18 @@ Lead values [House]: rate from the stage to a sale x gross profit of a sale. Use
 - Limits: 90 days after the click, 63 days for enhanced conversions for leads [Google].
 - If sales land later than that, optimize to an earlier stage that happens inside the window, such as a qualified lead or a held meeting.
 - Upload daily. A late upload looks like a drop in performance.
+
+## B2C and B2B
+
+| | B2C | B2B |
+|-|-|-|
+| Usual path | Maximize Conversion Value, then Target ROAS once values are real | Maximize Conversions, then Target CPA on a qualified stage |
+| Volume problem | Rare at campaign level | Common. Combine campaigns or use a portfolio strategy before moving to an earlier stage |
+| Judge after | 2 weeks or 2 conversion cycles | 2 conversion cycles of the stage you bid on. Check closed sales each quarter |
+| Value | Order value, better still margin | Close rate x gross profit of a deal, varied by segment |
+| Trap | A blended target across different margins | A cheap lead target that fills the CRM with the wrong companies |
+
+All of this is [House].
 
 ## New customers
 

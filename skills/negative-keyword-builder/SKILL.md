@@ -5,7 +5,7 @@ description: Design a negative keyword structure for a Google Ads account, with 
 
 # Negative Keyword Builder
 
-Deliver negatives that are ready to paste, placed at the right level, with a match type on every line. Read `references/google-facts.md`, section 7, for limits and matching rules.
+Deliver negatives that are ready to paste, placed at the right level, with a match type on every line. Read `references/google-facts.md`, section 7, for limits and matching rules, and `references/business-models.md` for what changes between B2C and B2B.
 
 The word lists here are [House] starting points. None of them is safe for every account. A wrong negative blocks good customers without any warning, so check each word against what the client sells.
 
@@ -60,6 +60,11 @@ Go through each word and ask: could a good customer type this? Remove it if yes.
 | Support | login, sign in, customer service, phone number | Existing customers are a target |
 
 Leave these out of default lists. They often come from buyers: `review`, `reviews`, `vs`, `best`, `cost`, `price`, `how to`, `what is`. Block them only when the data shows they waste money.
+
+By buyer, to check with the client:
+- **B2B**: words that show a private buyer, such as `for home`, `personal`, `kids`, `near me`, `cheap`, and student terms. Keep `small business` unless the client only serves large firms.
+- **B2C**: words that show a trade buyer, such as `wholesale`, `bulk`, `distributor`, `supplier`, `oem`. Keep them if the client sells to trade.
+- **Both**: do not block either side at account level. Use campaign negatives to send each group to its own campaign.
 
 Industry ideas, to check with the client:
 - Software: nulled, github, open source, certification
