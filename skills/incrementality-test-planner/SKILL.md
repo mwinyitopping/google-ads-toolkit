@@ -131,7 +131,7 @@ Decide on the numbers that matter to the business, not on lift alone.
 
 There is no universal "good" lift percentage. A 5% lift on a large base can be very profitable, and a 50% lift on a small one can lose money.
 
-Conversion Lift reports use a Bayesian method with an 80% credible interval [Google]. Do not describe it as 95% confidence.
+Conversion Lift reports use a Bayesian method with an 80% credible interval ([Google](https://support.google.com/google-ads/answer/16627074)). Do not describe it as 95% confidence.
 
 ## Agree this before launch
 

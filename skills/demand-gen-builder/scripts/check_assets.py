@@ -105,7 +105,10 @@ def check(kind, assets):
 
     counts = dict.fromkeys(spec["images"], 0)
     for image in assets.get("images", []):
-        label, w, h = image.get("name", "image"), image["width"], image["height"]
+        label, w, h = image.get("name", "image"), image.get("width") or 0, image.get("height") or 0
+        if w <= 0 or h <= 0:
+            errors.append(f"image {label}: width and height in pixels are needed")
+            continue
         shape = shape_of(w, h, image.get("logo", False))
         if shape not in counts:
             errors.append(f"image {label}: {w} x {h} does not fit a shape used here")
@@ -127,7 +130,10 @@ def check(kind, assets):
     if not videos:
         warnings.append("videos: none given")
     for video in videos:
-        seconds, label = video["seconds"], video.get("name", "video")
+        seconds, label = video.get("seconds"), video.get("name", "video")
+        if not seconds:
+            errors.append(f"video {label}: length in seconds is needed")
+            continue
         if rule["shortest"] and seconds < rule["shortest"]:
             errors.append(f"video {label}: {seconds} seconds, needs {rule['shortest']} or more")
         elif not 10 <= seconds <= 60:

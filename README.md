@@ -234,6 +234,8 @@ Incremental CPA: 77.12
 Incremental ROAS: 129.7%
 Permutation p-value: 0.029 from 70 group assignments
 Reading: a difference this large is unlikely from chance alone.
+The p-value is only valid if geos were assigned to groups at random.
+The range with one geo removed is a stability check, not a confidence interval.
 ```
 
 ## B2C or B2B

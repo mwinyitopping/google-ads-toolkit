@@ -95,7 +95,7 @@ Everything here is **[Google]**. Working rules live in the skills, marked **[Hou
 - Smallest usable list: 100 active users in the last 30 days for Search, Display and YouTube. Customer lists not uploaded or refreshed since 1 February 2024 need 1,000. [Audience manager](https://support.google.com/google-ads/answer/7558048)
 - Customer Match: members expire after 540 days, and at least 100 have to be added or updated in that time. All compliant accounts get observation and exclusion. Targeting and manual bid changes need 90 days of history and over 50,000 USD lifetime spend. First-party data only. Google recommends Data Manager over the Google Ads API for new integrations. [Policy](https://support.google.com/adspolicy/answer/6299717)
 - Sensitive interest categories cannot use customer lists, your data segments, audience expansion or lookalikes. In the US and Canada, housing, employment and consumer finance ads cannot target by gender, age, parental status, marital status or ZIP code. Under 18s get no personalized ads. [Policy](https://support.google.com/adspolicy/answer/143465)
-- Optimized targeting in Demand Gen can be turned off in the ad group. Google recommends keeping it. [Create a campaign](https://support.google.com/google-ads/answer/13695389)
+- Optimized targeting is on by default in Demand Gen and can show ads beyond the chosen audience. [Optimized targeting](https://support.google.com/google-ads/answer/10537509) It can be turned off in the ad group. Google recommends keeping it. [Create a campaign](https://support.google.com/google-ads/answer/13695389)
 
 ## 8. Conversion tracking
 

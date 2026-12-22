@@ -140,6 +140,12 @@ class Assets(unittest.TestCase):
         self.assertEqual(errors, [])
         self.assertTrue(warnings)
 
+    def test_missing_sizes_are_reported(self):
+        a = {**pmax_assets(), "images": [{"width": 0, "height": 0}, {}], "videos": [{}]}
+        text = "\n".join(check_assets.check("pmax", a)[0])
+        self.assertIn("width and height", text)
+        self.assertIn("length in seconds", text)
+
     def test_double_width_counts_twice(self):
         self.assertEqual(check_assets.ad_length("\u5e83\u544a"), 4)
 
