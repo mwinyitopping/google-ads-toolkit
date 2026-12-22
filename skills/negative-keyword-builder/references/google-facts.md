@@ -1,6 +1,6 @@
 # Google Ads facts, checked December 2026
 
-Every line here comes from a Google page and was checked on 22 December 2026. Most pages were read live. Some were read through cached copies that can be days or weeks older. Google changes these pages without notice. If a decision depends on a line and today is more than 60 days after that date, open the link and check again.
+Every line here comes from a Google page and was checked on 22 December 2026. Many pages were read through stored copies, most of them from October to December 2026, so a very recent edit can be missing. Google changes these pages without notice. If a decision depends on a line and today is more than 60 days after that date, open the link and check again.
 
 Labels used in this toolkit:
 
@@ -16,11 +16,12 @@ Labels used in this toolkit:
 | January 2027 | Manual language targeting stops being supported in the API for Search, AI Max, and Performance Max on Google Search. In the interface this began in September 2026. Performance Max still uses the setting on its other channels | Match ad and landing page language to the audience. Do not rely on the setting to split Search campaigns | [Help](https://support.google.com/google-ads/answer/1722078), [API](https://developers.google.com/google-ads/api/docs/deprecations) |
 | 31 January 2027 | Merchant Center product images must be at least 500 x 500 pixels. 1500 x 1500 is recommended | Audit feed images now | [Help](https://support.google.com/merchants/answer/6324350) |
 | January 2027 | Healthcare and medicines policy clarifications | Regulated advertisers should read the notice | [Policy](https://support.google.com/adspolicy/answer/18876139) |
-| January 2027 | Search Campaigns for Travel: Hotels becomes generally available. Things to Do and Events are already live | Hotel advertisers can plan for it | [Highlights of 2026](https://business.google.com/us/accelerate/announcements/google-ads-highlights-of-2026/) |
+| From Q4 2026, general availability January 2027 | Hotel campaigns move to Search campaigns for Travel. Things to Do and Events are already live | Hotel advertisers should move by hand first and rebuild manual bids. The account notice has the date | [Highlights of 2026](https://business.google.com/us/accelerate/announcements/google-ads-highlights-of-2026/) |
 | Early 2027 | Financial services verification starts in the United States and Canada. No exact date published | Get regulator and registry records ready | [Announcement](https://blog.google/products/ads-commerce/financial-services-verification-united-states-canada/) |
 | February 2027 | Existing call-only ads stop getting impressions. Creation ended in early 2026 | Move to responsive search ads with call assets | [Help](https://support.google.com/google-ads/answer/16598240) |
 | February 2027 | The current way Search campaigns share spend with the Display Network goes away | To keep today's behaviour, set Display Network to Low priority with a 50% allocation | [Announcement](https://blog.google/products/ads-commerce/channel-prioritization-budget-allocation/) |
 | February to November 2027 | Google Ads API v23 to v26 sunset in turn: v23 February, v24 May, v25 August, v26 November | Applies to API integrations | [API](https://developers.google.com/google-ads/api/docs/sunset-dates) |
+| 2027 | Local Services Ads outside the United States, and the remaining US categories, move into Performance Max with pay per lead. The first US groups moved from August 2026 | Download lead history before the move | [Help](https://support.google.com/google-ads/answer/17213585) |
 | Starting 2027 | Access to Qualified Future Conversions expands globally | Ask whether the account has it | [Highlights of 2026](https://business.google.com/us/accelerate/announcements/google-ads-highlights-of-2026/) |
 | No date published | New Display campaigns will only be possible inside Demand Gen, and remaining eligible Display campaigns will move automatically. The voluntary migration tool began rolling out in June 2026 | Do not build a long term plan on standalone Display. Manual CPC, viewable impressions, portfolio strategies and shared budgets do not carry over | [Help](https://support.google.com/google-ads/answer/17051545) |
 

@@ -8,7 +8,8 @@ Ask first: **who pays, how do they buy, and when is the money real?** "B2B" and 
 |-|-|-|-|-|
 | B2C ecommerce | Shoes, furniture | Purchase with real value | Shopping or Performance Max with a feed, plus brand Search | Buying sales that lose money after margin and returns |
 | B2C leads | Insurance, home services, education | Booked job, quote accepted, enrolment | Search | Paying for form fills that never buy |
-| B2C local | Dentist, restaurant, gym | Booking, call, store visit | Search, then Performance Max with store goals | Clicks from outside the area |
+| B2C local | Dentist, restaurant, gym | Booking, call, store visit | Search, Local Services Ads where the category allows, then Performance Max with store goals | Clicks from outside the area |
+| B2C travel | Hotel, tour, rental | Booking value after cancellations | Search campaign for Travel with a feed, plus brand Search | Counting cancelled bookings as revenue |
 | B2C app | Game, banking app | In-app action after install | App campaign | Cheap installs that never open twice |
 | B2B leads, short cycle | Payroll tool, small software plans | Trial that activates, qualified demo | Search | Consumers and job seekers using the same words |
 | B2B leads, long cycle | Enterprise software, machinery | Qualified lead or meeting held | Search on narrow, high intent themes | Too few conversions for bidding to learn from |

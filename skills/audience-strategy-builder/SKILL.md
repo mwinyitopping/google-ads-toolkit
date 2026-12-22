@@ -53,7 +53,7 @@ Start with Observation in Search [Google]. Move to Targeting only for a separate
 | 6 | App users, video viewers | Trial users who did not convert |
 
 Facts that decide what is possible [Google]:
-- At least 100 active users in the last 30 days for Search, Display and YouTube. Customer lists uploaded or refreshed before 1 February 2024 need 1,000 matched users.
+- At least 100 active users in the last 30 days for Search, Display and YouTube. Customer lists not uploaded or refreshed since 1 February 2024 need 1,000.
 - Customer list members expire after 540 days. A list needs at least 100 members added or updated in that time to stay eligible.
 - **Access.** Every compliant account can use customer lists for observation and exclusion. Targeting and manual bid changes need 90 days of history and more than 50,000 USD lifetime spend.
 - Only data that customers gave the business directly. Bought lists are not allowed.

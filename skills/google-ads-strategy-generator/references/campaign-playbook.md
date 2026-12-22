@@ -1,6 +1,6 @@
 # Campaign playbook
 
-How to choose and run each campaign type. Checked December 2026. [Google] lines are sourced in `google-facts.md` and `campaign-facts.md`. [House] lines are the author's working rules and can be overruled by account data.
+How to choose and run each campaign type. Checked December 2026. [Google] lines are sourced in `google-facts.md`, `campaign-facts.md` and `specialist-facts.md`. [House] lines are the author's working rules and can be overruled by account data.
 
 ## Choosing campaign types
 
@@ -11,6 +11,8 @@ How to choose and run each campaign type. Checked December 2026. [Google] lines 
 | Reach more demand across Google | Performance Max | Conversions reflect real business value |
 | Create demand | Demand Gen | Search is not budget-limited and there is image or video creative |
 | Be remembered by many people | Video reach or views | There is a budget that does not have to pay back in last-click sales |
+| Sell rooms or activities from a feed | Search campaign for Travel | Prices in the feed match the site |
+| Get calls for a local service | Search, plus Local Services Ads if the category is eligible | Someone answers the phone in business hours |
 | Grow an app | App campaign | An in-app event is tracked |
 | Protect the brand name | A separate Search campaign on exact match brand terms | Competitors appear on brand searches, or brand and non-brand results need separate budgets |
 

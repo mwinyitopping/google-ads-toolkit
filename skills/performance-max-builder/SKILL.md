@@ -28,8 +28,10 @@ Ask for: product feed status, images, logos and videos on hand, customer lists, 
 | Ecommerce without a feed | Fix the feed first if products can be listed |
 | Leads, B2B or B2C, with only raw form fills | Not yet [House]. It will find cheap forms |
 | Leads with a qualified stage imported, about 30 a month | Yes, bid on that stage |
-| B2B with fewer than about 15 qualified leads a month | Usually no [House]. Search first, combine campaigns |
+| Leads with 15 to 30 qualified a month | Only after Search is funded, as one campaign with no target at first [House] |
+| Leads with fewer than about 15 qualified a month | Usually no [House]. Search first, combine campaigns |
 | Local business with several locations | Yes, with store goals. Google asks for 10 locations for store visits or sales and 5 for local actions [Google] |
+| Hotel with live prices, or a local service that wants to pay per lead | Special versions exist. Use travel-campaign-planner or local-services-ads-planner |
 | App installs | No. Use an App campaign [Google] |
 | Budget covers under about 30 conversions a month | Do not add it. Fund one campaign properly [House] |
 

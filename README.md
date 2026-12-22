@@ -1,4 +1,4 @@
-![Google Ads Toolkit: sixteen Claude skills to plan, build, run and check Google Ads](assets/banner.png)
+![Google Ads Toolkit: nineteen Claude skills to plan, build, run and check Google Ads](assets/banner.png)
 
 <p align="center">
   <a href="#the-skills">Skills</a> ·
@@ -12,7 +12,7 @@
 
 # Google Ads Toolkit
 
-Sixteen skills that teach Claude to do the working parts of Google Ads, from the budget split to the holdout test. They cover Search, AI Max, Performance Max, Demand Gen, Shopping, YouTube and App campaigns. Each one asks for the account's own numbers and returns something you can use, with the math shown.
+Nineteen skills that teach Claude to do the working parts of Google Ads, from the budget split to the holdout test. They cover Search, AI Max, Performance Max, Demand Gen, Shopping, YouTube, App and travel campaigns, Local Services Ads and Display & Video 360. Each one asks for the account's own numbers and returns something you can use, with the math shown.
 
 - **For B2C and B2B.** A store, a local service and a company with a six month sales cycle get different advice, not the same template.
 - **Sourced.** Google's rules link to Google's own pages, checked in December 2026, with the changes dated 2027.
@@ -35,6 +35,9 @@ Sixteen skills that teach Claude to do the working parts of Google Ads, from the
 | | [Shopping and feed optimizer](#shopping-and-feed-optimizer) | Get more from a product feed |
 | | [YouTube campaign planner](#youtube-campaign-planner) | Buy reach or views, with scripts |
 | | [App campaign planner](#app-campaign-planner) | Get users who do more than install |
+| | [Travel campaign planner](#travel-campaign-planner) | Fill rooms and tours, and move off Hotel campaigns |
+| | [Local Services Ads planner](#local-services-ads-planner) | Pay per lead, and prepare for the move to Performance Max |
+| | [Display & Video 360 planner](#display--video-360-planner) | Decide if you need it, then plan it |
 | **Run** | [Smart Bidding advisor](#smart-bidding-advisor) | Pick a bid strategy and the number to set |
 | | [Pacing monitor](#pacing-monitor) | Keep spend on a monthly target, with approval for every change |
 | **Check** | [Account audit](#account-audit) | Find what is wrong and what to fix first |
@@ -140,6 +143,30 @@ Sixteen skills that teach Claude to do the working parts of Google Ads, from the
 
 [Read the skill](skills/app-campaign-planner/SKILL.md) · [Asset checker](skills/app-campaign-planner/scripts/check_assets.py)
 
+#### Travel campaign planner
+
+> **Ask:** We run manual Hotel campaigns for six properties. What do we do before Google moves them?
+
+**You get** the booking value after cancellations, a campaign plan, and a move sheet that rebuilds bids so longer stays are not underbid.
+
+[Read the skill](skills/travel-campaign-planner/SKILL.md)
+
+#### Local Services Ads planner
+
+> **Ask:** I run a plumbing company. Half my Local Services leads are junk.
+
+**You get** the highest price a lead is worth, settings, a routine for calls and ratings, and a checklist for the move into Performance Max.
+
+[Read the skill](skills/local-services-ads-planner/SKILL.md)
+
+#### Display & Video 360 planner
+
+> **Ask:** Our agency wants to move $50,000 to Display & Video 360. Should we?
+
+**You get** a verdict with the fee math, then structure, pacing, bidding, suitability settings and a first month plan.
+
+[Read the skill](skills/display-video-360-planner/SKILL.md)
+
 ### Run
 
 #### Smart Bidding advisor
@@ -220,7 +247,7 @@ The campaign types are the same. What counts as success is not.
 | Copy | Price, delivery, reviews | Who it is for, proof, a price that filters |
 | Judge after | Weeks | A full cycle of the stage you bid on |
 
-Every skill reads the same guide: [business-models.md](shared/business-models.md). It separates seven models, because a wholesaler with an online store and a software company are both B2B and need different plans.
+Every skill reads the same guide: [business-models.md](shared/business-models.md). It separates eight models, because a wholesaler with an online store and a software company are both B2B and need different plans.
 
 ## What changes in 2027
 
@@ -228,12 +255,14 @@ Every skill reads the same guide: [business-models.md](shared/business-models.md
 |-|-|
 | January | New Dynamic Search Ads campaigns can no longer be created |
 | 31 January | Merchant Center product images must be at least 500 x 500 pixels |
+| January | Hotel campaigns: the replacement, Search campaigns for Travel, becomes generally available |
 | February | Remaining Dynamic Search Ads move to AI Max |
 | February | Call-only ads stop showing |
 | February | Search campaigns lose the current Display Network spend setup |
 | Early 2027 | Financial services verification starts in the United States and Canada |
+| During 2027 | Local Services Ads outside the United States move into Performance Max |
 
-The full list, with links to Google, is in [google-facts.md](shared/google-facts.md). Limits for each campaign type are in [campaign-facts.md](shared/campaign-facts.md).
+The full list, with links to Google, is in [google-facts.md](shared/google-facts.md). Limits for each campaign type are in [campaign-facts.md](shared/campaign-facts.md), and travel, Local Services Ads and Display & Video 360 are in [specialist-facts.md](shared/specialist-facts.md).
 
 ## Google rule or house rule?
 
@@ -249,7 +278,8 @@ Google edits its pages often. If a decision depends on a fact and the check date
 ## Limits
 
 - The pacing scripts passed tests against simulated Google services. They have not been run in a live Google Ads account. Preview them first and start with one low risk campaign.
-- Not covered in depth: Hotel and Travel campaigns, Local Services Ads, and Display & Video 360. Standalone Display is moving into Demand Gen, so it is covered there.
+- Travel, Local Services Ads and Display & Video 360 are changing quickly. Check those links again after 30 days, not 60.
+- Standalone Display is moving into Demand Gen, so it is covered there.
 - The skills work from what you paste or upload. They do not connect to your Google Ads account.
 - This is advertising advice, not legal or compliance review.
 - Independent work, not made or endorsed by Google. Google Ads is a trademark of Google LLC.

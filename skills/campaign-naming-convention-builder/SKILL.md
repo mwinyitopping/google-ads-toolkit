@@ -33,6 +33,7 @@ One separator everywhere: a space, a pipe, a space. Pick one spelling for each v
 | `DemandGen` | Demand Gen |
 | `Video` | Video reach or view campaigns |
 | `App` | App campaigns |
+| `Hotel` | Existing Hotel campaigns only. These are moving to Search |
 | `Display` | Existing Display campaigns only. These are moving into Demand Gen |
 
 AI Max is a setting inside a Search campaign, not a campaign type, so it belongs in Mode.
@@ -46,6 +47,8 @@ AI Max is a setting inside a Search campaign, not a campaign type, so it belongs
 | `AIMax` | Search campaign with AI Max on |
 | `Feed` | Performance Max, Shopping or Demand Gen with a product feed |
 | `NoFeed` | Performance Max or Demand Gen without a product feed |
+| `Travel` | Search campaign for Travel, with a travel feed |
+| `PayPerLead` | Performance Max with pay-per-lead goals, the former Local Services Ads |
 | `Reach`, `Views` | Video campaign goal |
 | `Installs`, `Engagement`, `PreReg` | App campaign type |
 
