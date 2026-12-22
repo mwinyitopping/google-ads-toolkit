@@ -1,0 +1,8 @@
+{
+  "name": "google-ads-toolkit",
+  "version": "1.0.0",
+  "description": "Eight Google Ads skills: strategy, naming, audit, negatives, RSA copy, budget pacing, Smart Bidding and incrementality tests. Facts checked December 2026.",
+  "author": { "name": "lyfstylco" },
+  "license": "MIT",
+  "keywords": ["google-ads", "ppc", "paid-search", "marketing"]
+}

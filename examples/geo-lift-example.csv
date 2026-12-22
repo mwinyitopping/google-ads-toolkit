@@ -1,0 +1,17 @@
+geo,group,period,conversions,value,extra_cost
+Market A,exposed,pre,310,31000,
+Market A,exposed,test,352,35200,5200
+Market B,exposed,pre,265,26500,
+Market B,exposed,test,301,30100,4600
+Market C,exposed,pre,240,24000,
+Market C,exposed,test,268,26800,4100
+Market D,exposed,pre,205,20500,
+Market D,exposed,test,236,23600,3700
+Market E,withheld,pre,298,29800,
+Market E,withheld,test,271,27100,
+Market F,withheld,pre,251,25100,
+Market F,withheld,test,230,23000,
+Market G,withheld,pre,228,22800,
+Market G,withheld,test,204,20400,
+Market H,withheld,pre,196,19600,
+Market H,withheld,test,181,18100,
