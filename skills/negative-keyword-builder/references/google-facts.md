@@ -1,6 +1,6 @@
 # Google Ads facts, checked December 2026
 
-Every line here comes from a Google page and was checked on 22 December 2026. Most pages were read live. Some were read through cached copies that can be days or weeks older. Google changes these pages without notice. If a decision depends on a line and today is more than 60 days after that date, open the link and check again.
+Every line here comes from a Google page and was checked on 22 December 2026. Many pages were read through stored copies, most of them from October to December 2026, so a very recent edit can be missing. Google changes these pages without notice. If a decision depends on a line and today is more than 60 days after that date, open the link and check again.
 
 Labels used in this toolkit:
 
@@ -11,16 +11,17 @@ Labels used in this toolkit:
 
 | When | Change | What to do | Source |
 |-|-|-|-|
-| January 2027 | New Dynamic Search Ads campaigns can no longer be created. A later developer reminder gives 15 January 2027 | Do not plan new DSA. Use AI Max for Search | [June post](https://developers.google.com/ads/blog/posts/2026/06/dynamic-search-ads-dsa-automigration), [August post](https://developers.google.com/ads/blog/posts/2026/08/migrate-campaign-level-broad-match-and) |
+| January 2027 | New Dynamic Search Ads can no longer be created. Google gives the month, not the day. Affected accounts get a reminder on 15 January 2027 | Do not plan new DSA. Use AI Max for Search | [June post](https://developers.google.com/ads/blog/posts/2026/06/dynamic-search-ads-dsa-automigration), [August post](https://developers.google.com/ads/blog/posts/2026/08/migrate-campaign-level-broad-match-and) |
 | 1 to 28 February 2027 | Remaining DSA ad groups move automatically to Search ad groups with AI Max. New DSA ad groups can no longer be created | Migrate by hand in January to control the settings | Same two posts, [Help](https://support.google.com/google-ads/answer/2471185) |
 | January 2027 | Manual language targeting stops being supported in the API for Search, AI Max, and Performance Max on Google Search. In the interface this began in September 2026. Performance Max still uses the setting on its other channels | Match ad and landing page language to the audience. Do not rely on the setting to split Search campaigns | [Help](https://support.google.com/google-ads/answer/1722078), [API](https://developers.google.com/google-ads/api/docs/deprecations) |
 | 31 January 2027 | Merchant Center product images must be at least 500 x 500 pixels. 1500 x 1500 is recommended | Audit feed images now | [Help](https://support.google.com/merchants/answer/6324350) |
 | January 2027 | Healthcare and medicines policy clarifications | Regulated advertisers should read the notice | [Policy](https://support.google.com/adspolicy/answer/18876139) |
-| January 2027 | Search Campaigns for Travel: Hotels becomes generally available. Things to Do and Events are already live | Hotel advertisers can plan for it | [Highlights of 2026](https://business.google.com/us/accelerate/announcements/google-ads-highlights-of-2026/) |
+| From Q4 2026, general availability January 2027 | Hotel campaigns move to Search campaigns for Travel. Things to Do and Events are already live | Hotel advertisers should move by hand first and rebuild manual bids. The account notice has the date | [Highlights of 2026](https://business.google.com/us/accelerate/announcements/google-ads-highlights-of-2026/) |
 | Early 2027 | Financial services verification starts in the United States and Canada. No exact date published | Get regulator and registry records ready | [Announcement](https://blog.google/products/ads-commerce/financial-services-verification-united-states-canada/) |
 | February 2027 | Existing call-only ads stop getting impressions. Creation ended in early 2026 | Move to responsive search ads with call assets | [Help](https://support.google.com/google-ads/answer/16598240) |
 | February 2027 | The current way Search campaigns share spend with the Display Network goes away | To keep today's behaviour, set Display Network to Low priority with a 50% allocation | [Announcement](https://blog.google/products/ads-commerce/channel-prioritization-budget-allocation/) |
-| February to November 2027 | Google Ads API v23 to v26 sunset in turn: v23 February, v24 May, v25 August, v26 November | Applies to API integrations | [API](https://developers.google.com/google-ads/api/docs/sunset-dates) |
+| February to November 2027 | Google Ads API v23 to v26 sunset in turn: v23 February, v24 May, v25 August, v26 November. Google calls these projected dates | Applies to API integrations | [API](https://developers.google.com/ads/blog/posts/2026/10/google-ads-api-release-and-sunset) |
+| 2027 | Local Services Ads outside the United States, and the remaining US categories, move into Performance Max with pay per lead. The first US groups moved from August 2026 | Download lead history before the move | [Help](https://support.google.com/google-ads/answer/17213585) |
 | Starting 2027 | Access to Qualified Future Conversions expands globally | Ask whether the account has it | [Highlights of 2026](https://business.google.com/us/accelerate/announcements/google-ads-highlights-of-2026/) |
 | No date published | New Display campaigns will only be possible inside Demand Gen, and remaining eligible Display campaigns will move automatically. The voluntary migration tool began rolling out in June 2026 | Do not build a long term plan on standalone Display. Manual CPC, viewable impressions, portfolio strategies and shared budgets do not carry over | [Help](https://support.google.com/google-ads/answer/17051545) |
 
@@ -43,7 +44,7 @@ Already in force by December 2026:
   - 27% for campaigns with over 70% of conversions from exact or phrase match (2025 data). [Think with Google, November 2026](https://business.google.com/en-all/think/search-and-video/uncap-growth-ai-search-predictable-roi/)
   - 7% for all three features compared with search term matching alone (2026 data). [Announcement](https://blog.google/products/ads-commerce/dsa-upgrade-to-ai-max-2026/)
 - Which of your own ads enters the auction, in order: (1) an exact match keyword identical to the search, which also beats Performance Max; (2) a phrase or broad keyword or search theme identical to the search; (3) relevance judged by AI; (4) Ad Rank. Budget limits, targeting, low search volume and disapprovals can break the order. In AI Mode, AI Overviews, Lens and autocomplete, the order may not hold. It does not cover Shopping ads. [Prioritization](https://support.google.com/google-ads/answer/2756257)
-- Google says duplicate keywords in one account do not raise your cost, because your own ads do not bid against each other. [Keyword matching](https://support.google.com/google-ads/answer/7478529)
+- Google says duplicate keywords in one account do not raise your cost, because only one of your bids enters the auction. [Keyword matching](https://support.google.com/google-ads/answer/7478529)
 - Ads in AI Overviews and AI Mode come from existing campaigns. Broad match, AI Max, Shopping and Performance Max can match the context. Exact and phrase match are eligible only for queries with direct commercial intent. There is no separate targeting, opt-out or separate reporting line. [Ads in AI experiences](https://support.google.com/google-ads/answer/18826097)
 
 ## 3. Smart Bidding
@@ -53,7 +54,7 @@ Already in force by December 2026:
 - Target CPA can start with no conversion history. Google suggests measuring it over the last 30 days with at least 30 conversions. [Target CPA](https://support.google.com/google-ads/answer/6268632)
 - If the baseline is unknown, Google suggests starting with a Maximize strategy, and using a relaxed target early on. [Starter concerns](https://support.google.com/google-ads/answer/18864413)
 - Target ROAS minimums: Search and Shopping 15 conversions in 30 days; Display 15 with values in 30 days; Demand Gen 50 in 35 days with 10 in the last 7, or 100 in 35 days across all Demand Gen campaigns; App 10 a day or 300 in 30 days; Hotel 50 a week. The page lists no minimum for Performance Max. [Target ROAS](https://support.google.com/google-ads/answer/6268637)
-- Value-based bidding needs at least two different values. Google recommends delays under 7 days, and reporting values for 3 weeks or 1 to 2 conversion cycles before switching. [Value-based bidding](https://support.google.com/google-ads/answer/15099424)
+- Value-based bidding needs at least two different values. Google recommends delays under 7 days, and reporting values for 3 weeks or 1 to 2 conversion cycles, whichever is longer, before switching. [Value-based bidding](https://support.google.com/google-ads/answer/15099424)
 - Seasonality adjustments suit events of 1 to 7 days and may work poorly past 14 days. [Seasonality](https://support.google.com/google-ads/answer/10369906)
 - Data exclusions are for conversion data outages. They are not available for Hotel, Travel or Demand Gen. [Data exclusions](https://support.google.com/google-ads/answer/10276486)
 - Smart Bidding Exploration works for Search, Performance Max and Shopping. Google suggests turning it on at least 6 weeks before a holiday peak. [Exploration](https://support.google.com/google-ads/answer/15489627)

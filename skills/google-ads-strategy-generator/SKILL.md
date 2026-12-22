@@ -10,6 +10,9 @@ Produce a strategy an account manager can build from directly. Fill in every fie
 Read first:
 - `references/google-facts.md` for Google's rules, dates and links. Section 1 lists what changes in 2027.
 - `references/campaign-playbook.md` for how to choose and run each campaign type.
+- `references/business-models.md` for what changes between B2C and B2B
+- `references/specialist-facts.md` for travel, Local Services Ads and Display & Video 360, only if the plan needs them
+- `references/campaign-facts.md` for limits per campaign type. Open only the sections the plan uses.
 
 Label claims in the output: **[Google]** when the facts file supports it, **[House]** for this skill's working rules. If today is more than 60 days after the check date in the facts file, recheck any line the strategy depends on.
 
@@ -17,7 +20,7 @@ Label claims in the output: **[Google]** when the facts file supports it, **[Hou
 
 Required:
 1. Company, what it sells, who buys it
-2. Business model: ecommerce, B2B, lead generation, local service, marketplace
+2. Business model, using the table in the business models file: B2C ecommerce, B2C leads, B2C local, B2C travel, B2C app, B2B leads with a short or long cycle, B2B ecommerce
 3. Monthly Google Ads budget and currency
 4. The action that counts as success
 5. Markets served
@@ -64,6 +67,14 @@ Tiers assume US dollars. Click costs vary by market and industry, so check the t
 | Ecommerce, $5,000 to $15,000 | 50% | 50% | 0% |
 | Ecommerce, over $15,000 | 40% | 40% | 20% |
 | Local service, over $5,000 | 75% | 25% | 0% |
+| B2B ecommerce, over $5,000 | 60% | 40% | 0% |
+
+These cases sit outside the table:
+- **App as the product**: App campaigns first. See app-campaign-planner.
+- **Hotels, rentals and activities**: a Search campaign for Travel with a feed. Do not plan new Hotel campaigns, because Google is moving them [Google]. See travel-campaign-planner.
+- **Eligible local services**: test Local Services Ads beside Search, with their own budget. See local-services-ads-planner.
+- **Publisher deals, connected TV or audio outside Google**: display-video-360-planner, only if fees and a trained buyer are in place.
+- **Awareness goal**: a separate Video budget with its own success measure, never taken from Search that still makes money. See youtube-campaign-planner.
 
 - Brand Search comes out of the Search share. Set it from actual brand demand, often 10% to 15% of Search [House].
 - Demand Gen needs at least 5 USD a day [Google], and Google advises a budget of at least 10 times the target CPA. If the split does not reach that, drop Demand Gen.
@@ -110,6 +121,25 @@ Decide AI Max per campaign and write down why. It is on by default in new Search
 ## Step 6: Check the calendar and policy
 
 Read section 1 of the facts file and list only the dated changes that affect this client. For finance clients in the US or Canada, include the verification planned for early 2027. For healthcare, include the January 2027 policy notice.
+
+## Step 7: Hand over the build
+
+Name the skill that builds each part, and only list the parts in the plan:
+
+| Part | Skill |
+|-|-|
+| Conversion actions and CRM import | conversion-tracking-planner |
+| Customer lists and exclusions | audience-strategy-builder |
+| Search ads and negatives | rsa-copy-builder, negative-keyword-builder |
+| AI Max choice and settings | ai-max-advisor |
+| Performance Max | performance-max-builder |
+| Products and Shopping | shopping-feed-optimizer |
+| Demand Gen | demand-gen-builder |
+| Video for awareness | youtube-campaign-planner |
+| App | app-campaign-planner |
+| Hotels, rentals, activities | travel-campaign-planner |
+| Local Services Ads | local-services-ads-planner |
+| Display & Video 360 | display-video-360-planner |
 
 ## Output
 

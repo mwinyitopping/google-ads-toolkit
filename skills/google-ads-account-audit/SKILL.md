@@ -10,12 +10,15 @@ Produce findings specific enough that someone else can carry out the fixes. Ever
 Read first:
 - `references/google-facts.md` for Google's rules, dates and links
 - `references/campaign-playbook.md` for how each campaign type should run
+- `references/business-models.md` for what changes between B2C and B2B
+- `references/specialist-facts.md` for travel, Local Services Ads and Display & Video 360, only if they are running
+- `references/campaign-facts.md` for limits per campaign type. Open only the sections the account uses
 
 Label claims **[Google]** or **[House]**. Every threshold in this skill is [House] unless marked. Thresholds are prompts to look closer, not verdicts.
 
 ## Inputs
 
-Minimum: what is running, approximate spend, industry, and what the user thinks is wrong.
+Minimum: what is running, approximate spend, industry, whether it sells to consumers, businesses or both, and what the user thinks is wrong.
 
 Ask for, last 90 days unless noted:
 1. Campaign report: type, status, budget, bid strategy, cost, conversions, value, impression share, lost impression share (budget and rank)
@@ -66,6 +69,8 @@ Check the account against section 1 of the facts file. Flag every item with a da
 - Search campaigns with the Display Network on: spend setup changes in February 2027
 - Standalone Display campaigns: moving into Demand Gen, no cut-off date published
 - Campaigns that used campaign-level broad match or automatically created assets: now on AI Max. Check what was switched on
+- Hotel and Things to do campaigns: moving to Search campaigns for Travel. Check for a date in the account notices, and for manual bids that relied on length of stay
+- Local Services Ads: moving into Performance Max with pay per lead, by phase. Download lead history before the move
 - Product images under 500 x 500 pixels: deadline 31 January 2027
 - Finance advertisers in the US or Canada: verification planned for early 2027
 
@@ -90,6 +95,24 @@ Read AI Max rows separately. The report leaves out low volume searches [Google],
 - Ad groups with no responsive search ad, or only one. Google recommends at least 2, and the limit is 3 [Google].
 - Performance Max with no brand exclusion when the goal is new demand.
 - Performance Max channel report: does one channel take spend without conversions?
+
+### By campaign type
+
+Check only the types that are running:
+
+| Type | Look for |
+|-|-|
+| Search with AI Max | On by default and never reviewed, final URL expansion sending traffic to blog, help or careers pages, no brand exclusions |
+| Performance Max | Raw form fills as the goal, asset groups below the asset minimums, brand share of results unknown |
+| Shopping | Disapproved best sellers, missing GTINs, one ROAS target across very different margins, images under 500 x 500 pixels |
+| Demand Gen | Daily budget under 10 times the target CPA [Google], judged on last click only, no video |
+| Video | A reach or views campaign judged on leads |
+| App | Bidding on installs when a later event has volume, budget under the multiple of the bid Google asks for |
+| Travel | Still on Hotel campaigns with Enhanced CPC or CPC%, revenue reported without cancellations, price mismatches |
+| Local Services Ads | Missed calls, services nobody wants switched on, leads never rated, cost judged per lead and not per job |
+| Audiences | No customer list, past buyers not excluded where they should be, limits for sensitive categories |
+
+**B2B accounts**: check that a CRM stage reaches Google Ads, and look for consumer, job and student searches. **B2C accounts**: check values against margin and returns, and the split between new and past customers.
 
 ## Step 6: Locations
 

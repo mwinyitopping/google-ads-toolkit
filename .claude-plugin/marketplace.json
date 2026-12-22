@@ -1,12 +1,12 @@
 {
   "name": "google-ads-toolkit",
   "owner": { "name": "Mwinyi Topping" },
-  "description": "Eight Claude skills to plan, build, run and check Google Ads.",
+  "description": "Nineteen Claude skills to plan, build, run and check Google Ads, for B2C and B2B.",
   "plugins": [
     {
       "name": "google-ads-toolkit",
       "source": "./",
-      "description": "Strategy, naming, audit, negatives, search ad copy, budget pacing, Smart Bidding and incrementality tests."
+      "description": "Search, AI Max, Performance Max, Demand Gen, Shopping, YouTube, App, travel and Local Services campaigns, Display & Video 360, plus tracking, audiences, bidding, pacing, audit and incrementality."
     }
   ]
 }

@@ -5,13 +5,13 @@ description: Write responsive search ads for Google Ads, with up to 15 headlines
 
 # RSA Copy Builder
 
-Write search ads that read well in any combination and stay inside Google's limits. Read `references/google-facts.md`, section 6, for the rules and links.
+Write search ads that read well in any combination and stay inside Google's limits. Read `references/google-facts.md`, section 6, for the rules and links, and `references/business-models.md` for what changes between B2C and B2B.
 
 Use only claims the client has given you or that appear on their landing page. Never invent a number, rating, customer count, award or guarantee. Put a clear placeholder such as `[customer count]` where proof is missing, and list it under open items. Never output a placeholder as finished copy.
 
 ## Inputs
 
-Required: the offer, who searches for it and why, 3 to 5 reasons to choose it, one provable fact, the action wanted, and the landing page.
+Required: whether it sells to consumers or businesses, the offer, who searches for it and why, 3 to 5 reasons to choose it, one provable fact, the action wanted, and the landing page.
 
 Helpful: the ad group's keywords, current ads with asset ratings, campaign type (brand, non-brand, competitor), whether AI Max is on, and legal limits on claims.
 
@@ -77,6 +77,18 @@ If AI Max is on with final URL expansion or URL inclusions, pins may be ignored 
 - **Brand**: name first, then the official site, main products, offers and support for returning customers.
 - **Non-brand**: the search and the problem first. Lead with the brand only if people know it.
 - **Competitor**: talk about switching and what is different. No competitor names, no claims about what they lack unless proven.
+
+## B2C and B2B [House]
+
+| | B2C | B2B |
+|-|-|-|
+| Lead with | Product, price, delivery, availability | The problem or category, and who it is for |
+| Filter out | Wrong size, area or price range | Consumers and very small buyers: "For Teams of 50+", "From $900 a Month" |
+| Proof | Ratings, returns policy, years | Named customers with permission, certifications, integrations |
+| Action | Buy, book, get a quote | Book a demo, see pricing, start a trial |
+| Avoid | Industry words | "Free" unless there is a free plan, and vague words such as "solution" |
+
+If an ad has to serve both groups, split the ad group and the landing page instead.
 
 ## Check the counts
 

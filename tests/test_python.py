@@ -11,6 +11,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "skills/incrementality-test-planner/scripts"))
 sys.path.insert(0, str(ROOT / "skills/rsa-copy-builder/scripts"))
 sys.dont_write_bytecode = True
+sys.path.insert(0, str(ROOT / "shared"))
+sys.path.insert(0, str(ROOT / "skills/shopping-feed-optimizer/scripts"))
+import check_assets  # noqa: E402
+import check_feed  # noqa: E402
 import check_rsa  # noqa: E402
 import geo_lift  # noqa: E402
 
@@ -100,6 +104,106 @@ class Package(unittest.TestCase):
                               "nope.csv"], capture_output=True, text=True)
         self.assertNotEqual(run.returncode, 0)
         self.assertIn("Error", run.stderr)
+
+
+def pmax_assets():
+    return {"headlines": ["Short one"] + [f"Headline number {i}" for i in range(10)],
+            "long_headlines": ["A longer headline that explains it", "Another long headline that differs"],
+            "descriptions": [f"Description number {i}." for i in range(4)], "business_name": "Acme",
+            "images": [{"width": 1200, "height": 628}] * 4 + [{"width": 1200, "height": 1200}] * 4
+            + [{"width": 960, "height": 1200}] * 2 + [{"width": 1200, "height": 1200, "logo": True}],
+            "videos": [{"seconds": 20}]}
+
+
+class Assets(unittest.TestCase):
+    def test_good_pmax_group_is_clean(self):
+        self.assertEqual(check_assets.check("pmax", pmax_assets()), ([], []))
+
+    def test_pmax_problems_are_found(self):
+        a = pmax_assets()
+        a["headlines"] = ["Sixteen letters!", "Sixteen letters!", "x" * 31]
+        a["images"] = [{"width": 500, "height": 262}, {"width": 100, "height": 700}]
+        a["videos"] = [{"seconds": 6}]
+        a["business_name"] = ""
+        text = "\n".join(check_assets.check("pmax", a)[0])
+        for part in ("31 characters", "same as", "15 characters or fewer", "needs at least 600 x 314",
+                     "does not fit", "square 1:1: 0 given", "square logo 1:1: 0", "6 seconds", "business_name"):
+            self.assertIn(part, text)
+
+    def test_demand_gen_headline_rule(self):
+        a = {**pmax_assets(), "headlines": ["x" * 40, "y" * 31]}
+        self.assertEqual(check_assets.check("demandgen", a)[0],
+                         ["headlines: at least one must be 30 characters or fewer"])
+
+    def test_app_needs_only_text(self):
+        errors, warnings = check_assets.check("app", {"headlines": ["Track time"], "descriptions": ["Send the invoice."]})
+        self.assertEqual(errors, [])
+        self.assertTrue(warnings)
+
+    def test_missing_sizes_are_reported(self):
+        a = {**pmax_assets(), "images": [{"width": 0, "height": 0}, {}], "videos": [{}]}
+        text = "\n".join(check_assets.check("pmax", a)[0])
+        self.assertIn("width and height", text)
+        self.assertIn("length in seconds", text)
+
+    def test_double_width_counts_twice(self):
+        self.assertEqual(check_assets.ad_length("\u5e83\u544a"), 4)
+
+
+class Feed(unittest.TestCase):
+    good = {"id": "1", "title": "Acme Trail Shoe Blue Size 10 Waterproof", "description": "A shoe.",
+            "link": "https://example.com/1", "image_link": "https://example.com/1.jpg",
+            "availability": "in_stock", "price": "120.00 USD", "brand": "Acme", "gtin": "4006381333931"}
+
+    def test_good_product_is_clean(self):
+        self.assertEqual(check_feed.check_row(self.good), ([], []))
+
+    def test_gtin_check_digit(self):
+        self.assertTrue(check_feed.valid_gtin("4006381333931"))
+        self.assertTrue(check_feed.valid_gtin("036000291452"))
+        self.assertFalse(check_feed.valid_gtin("4006381333932"))
+        self.assertFalse(check_feed.valid_gtin("12345"))
+
+    def test_bad_product(self):
+        bad = {**self.good, "title": "x" * 151, "price": "$120", "availability": "yes", "gtin": "1", "link": "example.com"}
+        text = "\n".join(check_feed.check_row(bad)[0])
+        for part in ("title over 150", "price not in", "availability value", "gtin has", "link must start"):
+            self.assertIn(part, text)
+
+    def test_structured_title_is_enough(self):
+        row = {**self.good, "title": "", "structured_title": "trained_algorithmic_media:Acme Trail Shoe"}
+        self.assertEqual(check_feed.check_row(row)[0], [])
+
+    def test_file_with_duplicates(self):
+        for mark in ("\t", ","):
+            with tempfile.TemporaryDirectory() as folder:
+                path = Path(folder) / "feed.txt"
+                with open(path, "w", newline="") as f:
+                    w = csv.writer(f, delimiter=mark)
+                    w.writerow([k.replace("_", " ") for k in self.good])
+                    w.writerow(self.good.values())
+                    w.writerow(self.good.values())
+                run = subprocess.run([sys.executable, ROOT / "skills/shopping-feed-optimizer/scripts/check_feed.py", path],
+                                     capture_output=True, text=True)
+                self.assertIn("id used more than once: 2", run.stdout)
+                self.assertEqual(run.returncode, 1)
+
+
+class Package(unittest.TestCase):
+    def test_copies_match_shared_files(self):
+        for source in (ROOT / "shared").iterdir():
+            if source.is_file():
+                for copy in (ROOT / "skills").glob(f"*/*/{source.name}"):
+                    self.assertEqual(copy.read_text(), source.read_text(), copy)
+
+    def test_files_named_in_skills_exist(self):
+        import re
+        for skill in (ROOT / "skills").glob("*/SKILL.md"):
+            text = skill.read_text()
+            self.assertIn(f"name: {skill.parent.name}\n", text)
+            self.assertIn("business-models.md", text)
+            for name in re.findall(r"(?:references|scripts)/[\w.-]+\.(?:md|py|js)", text):
+                self.assertTrue((skill.parent / name).exists(), f"{skill}: {name}")
 
 
 if __name__ == "__main__":

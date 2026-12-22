@@ -5,7 +5,7 @@ description: Choose and steer Google Ads Smart Bidding (Maximize Conversions, Ma
 
 # Smart Bidding Advisor
 
-Tell the user which strategy to use, which lever to pull and the exact number to set, calculated from their data. Read `references/google-facts.md`, sections 3, 4, 5 and 11, for the sources behind every **[Google]** label. **[House]** marks this skill's own rules.
+Tell the user which strategy to use, which lever to pull and the exact number to set, calculated from their data. Read `references/google-facts.md`, sections 3, 4, 5 and 11, for the sources behind every **[Google]** label. **[House]** marks this skill's own rules. Read `references/business-models.md` for what changes between B2C and B2B.
 
 If a [House] rule conflicts with Google, Google wins. If two Google pages conflict, say so and use the cautious reading. Section 11 lists the known conflicts.
 
@@ -53,7 +53,7 @@ Too few conversions to get a baseline? Check tracking, budget, keyword reach and
 Rules:
 - Since 17 August 2026, a campaign with a target that is limited by budget aims closer to the target instead of beating it [Google]. A loose target on a limited budget now costs efficiency. Google's advice for keeping current performance: set the target to the actual CPA or ROAS of the previous month, without the conversion delay period.
 - With a target, keep the budget comfortably above spend. If the budget is fixed and cannot move, either set the target you truly want or drop the target.
-- Google sets no limit on how often or how far a target can change, and a change does not start the Learning status [Google]. Large changes can cause a cycle or two of volatility [Google]. Make one change per conversion cycle, so the effect can be read [House].
+- Google sets no limit on how often or how far a target can change, and a change does not start the Learning status [Google]. Performance can take 1 to 2 conversion cycles to settle at the new goal [Google]. Make one change per conversion cycle, so the effect can be read [House].
 - Budget steps: 20% or less, and 15% or less for Demand Gen. Google's pages disagree on whether larger budget changes disturb learning. This is the cautious reading.
 - Use the bid simulator before choosing a number.
 
@@ -61,7 +61,7 @@ Rules:
 
 ### Baseline window
 
-Use 28 to 30 days and leave out the most recent days that are still collecting conversions. Google's example: with a 2 day delay, look at 28 days and skip the last 2 [Google]. Skip outage periods and sale events too.
+Use 28 to 30 days and leave out the most recent days that are still collecting conversions. Google says to exclude the conversion delay period [Google]. For example, with a 2 day delay, look at 28 days and skip the last 2. Skip outage periods and sale events too.
 
 ### Target CPA
 
@@ -103,7 +103,7 @@ Example: 40% margin gives a break-even ROAS of 250%. If the baseline is worse th
 ## Value-based bidding
 
 Needs all of these [Google]:
-- at least two different values, all above zero
+- at least two different values. For Demand Gen, only conversions with a value above zero count toward the minimum
 - values reported for 3 weeks or 1 to 2 conversion cycles before switching, whichever is longer. Do not backfill old values
 - the Target ROAS minimum for the campaign type, listed in section 3 of the facts file
 - ideally a conversion delay under 7 days
@@ -118,6 +118,18 @@ Lead values [House]: rate from the stage to a sale x gross profit of a sale. Use
 - Limits: 90 days after the click, 63 days for enhanced conversions for leads [Google].
 - If sales land later than that, optimize to an earlier stage that happens inside the window, such as a qualified lead or a held meeting.
 - Upload daily. A late upload looks like a drop in performance.
+
+## B2C and B2B
+
+| | B2C | B2B |
+|-|-|-|
+| Usual path | Maximize Conversion Value, then Target ROAS once values are real | Maximize Conversions, then Target CPA on a qualified stage |
+| Volume problem | Rare at campaign level | Common. Combine campaigns or use a portfolio strategy before moving to an earlier stage |
+| Judge after | 2 weeks or 2 conversion cycles | 2 conversion cycles of the stage you bid on. Check closed sales each quarter |
+| Value | Order value, better still margin | Close rate x gross profit of a deal, varied by segment |
+| Trap | A blended target across different margins | A cheap lead target that fills the CRM with the wrong companies |
+
+All of this is [House].
 
 ## New customers
 

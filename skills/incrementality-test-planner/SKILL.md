@@ -7,7 +7,7 @@ description: Plan a test that shows whether Google Ads campaigns cause extra con
 
 Attribution shows which ads were present before a sale. It does not show whether the sale needed the ad. A controlled test does. Design one the user can run, with the decision agreed before the data comes in.
 
-Read `references/google-facts.md`, sections 10 and 11. **[Google]** marks what those pages support. **[House]** marks this skill's rules.
+Read `references/google-facts.md`, sections 10 and 11. **[Google]** marks what those pages support. **[House]** marks this skill's rules. Read `references/business-models.md` for what changes between B2C and B2B.
 
 ## Inputs
 
@@ -31,6 +31,8 @@ Helpful: sales by week and region for the last 6 months, planned promotions, con
 | Did video or Demand Gen ads cause more searches? | Search Lift | Same [Google] |
 
 Then check feasibility honestly. If the account has few conversions, few markets or a small budget, say that no test can give a clear answer. Suggest a longer test, a larger spend change, or a more frequent conversion. A weak test that reads "no lift" can kill a good campaign.
+
+**B2C** accounts often have the volume for a user-based or geo test on purchases. **B2B** accounts rarely do. For B2B, test on an earlier stage that happens in volume, such as qualified leads, use whole regions, and run through at least one full cycle of that stage [House]. If the company has under about 100 of that event a month, say that a test is unlikely to give a clear answer [House].
 
 ## Option 1: Conversion Lift based on users
 
@@ -105,7 +107,7 @@ python3 scripts/geo_lift.py results.csv
 
 The CSV has one row per market and period: `geo,group,period,conversions`, with optional `value` and `extra_cost`. Group is `exposed` or `withheld`. Period is `pre` or `test`. `extra_cost` is spend in the test period that the withheld markets did not get.
 
-It reports lift, incremental CPA and ROAS, a permutation p-value, and how much the result moves when any one market is removed. This is a simple method for a clear design. For matched market selection, power analysis or several test groups, use Google's open source [Meridian GeoX](https://developers.google.com/meridian/geox).
+It reports lift, incremental CPA and ROAS, a permutation p-value, and how much the result moves when any one market is removed. This is a simple method for a clear design. For automatic group selection by stratified sampling, or several test groups, use Google's open source [Meridian GeoX](https://developers.google.com/meridian/geox).
 
 ## Option 3: Performance Max uplift experiment
 
@@ -129,7 +131,7 @@ Decide on the numbers that matter to the business, not on lift alone.
 
 There is no universal "good" lift percentage. A 5% lift on a large base can be very profitable, and a 50% lift on a small one can lose money.
 
-Conversion Lift reports use a Bayesian method with an 80% credible interval [Google]. Do not describe it as 95% confidence.
+Conversion Lift reports use a Bayesian method with an 80% credible interval ([Google](https://support.google.com/google-ads/answer/16627074)). Do not describe it as 95% confidence.
 
 ## Agree this before launch
 
