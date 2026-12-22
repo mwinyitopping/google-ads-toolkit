@@ -107,7 +107,7 @@ Eight skills that teach Claude to do the working parts of Google Ads: the budget
 **Claude Code.** Run these two commands inside Claude Code:
 
 ```
-/plugin marketplace add lyfstylco/google-ads-toolkit
+/plugin marketplace add mwinyitopping/google-ads-toolkit
 /plugin install google-ads-toolkit@google-ads-toolkit
 ```
 
