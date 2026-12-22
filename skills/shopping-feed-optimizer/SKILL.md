@@ -85,7 +85,7 @@ One target across both sells the low margin products at a loss.
 
 Not sure? Google Ads has an experiment that compares the two. Use the same Target ROAS on both sides [Google].
 
-Both at once on the same products? Google says overlapping campaigns are decided by Ad Rank [Google]. Cleaner: split the products between them, so each result can be read [House].
+Both at once on the same products? Google's general rule is that the campaign with the higher Ad Rank serves [Google]. Its page does not name Standard Shopping. Cleaner: split the products between them, so each result can be read [House].
 
 **Campaign priority** (Low, Medium, High) only matters when several Shopping campaigns hold the same product. The highest priority bids first, even with a lower bid. When its budget runs out, the next level bids [Google]. Use it for sale items, with an inventory filter.
 

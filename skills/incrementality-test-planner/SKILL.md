@@ -107,7 +107,7 @@ python3 scripts/geo_lift.py results.csv
 
 The CSV has one row per market and period: `geo,group,period,conversions`, with optional `value` and `extra_cost`. Group is `exposed` or `withheld`. Period is `pre` or `test`. `extra_cost` is spend in the test period that the withheld markets did not get.
 
-It reports lift, incremental CPA and ROAS, a permutation p-value, and how much the result moves when any one market is removed. This is a simple method for a clear design. For matched market selection, power analysis or several test groups, use Google's open source [Meridian GeoX](https://developers.google.com/meridian/geox).
+It reports lift, incremental CPA and ROAS, a permutation p-value, and how much the result moves when any one market is removed. This is a simple method for a clear design. For automatic group selection by stratified sampling, or several test groups, use Google's open source [Meridian GeoX](https://developers.google.com/meridian/geox).
 
 ## Option 3: Performance Max uplift experiment
 

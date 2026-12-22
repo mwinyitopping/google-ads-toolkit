@@ -61,7 +61,7 @@ Rules:
 
 ### Baseline window
 
-Use 28 to 30 days and leave out the most recent days that are still collecting conversions. Google's example: with a 2 day delay, look at 28 days and skip the last 2 [Google]. Skip outage periods and sale events too.
+Use 28 to 30 days and leave out the most recent days that are still collecting conversions. Google says to exclude the conversion delay period [Google]. For example, with a 2 day delay, look at 28 days and skip the last 2. Skip outage periods and sale events too.
 
 ### Target CPA
 
@@ -103,7 +103,7 @@ Example: 40% margin gives a break-even ROAS of 250%. If the baseline is worse th
 ## Value-based bidding
 
 Needs all of these [Google]:
-- at least two different values, all above zero
+- at least two different values. For Demand Gen, only conversions with a value above zero count toward the minimum
 - values reported for 3 weeks or 1 to 2 conversion cycles before switching, whichever is longer. Do not backfill old values
 - the Target ROAS minimum for the campaign type, listed in section 3 of the facts file
 - ideally a conversion delay under 7 days

@@ -42,11 +42,11 @@ Say no, or not yet, when [House]:
 |-|-|-|
 | Efficient reach | Bumper, skippable in-stream, in-feed, Shorts | Target CPM |
 | Non-skippable reach | Bumper up to 6 seconds, standard 7 to 15, connected TV 16 to 30 | Target CPM |
-| Target frequency | Same formats. Weekly goal 2 to 7, or monthly 4 to 12. One ad group only | Target CPM |
+| Target frequency | Same formats. Multi-format ads: weekly goal 2 to 7, or monthly 4 to 12. Non-skippable alone, or skippable with bumper: weekly 2 to 4, or monthly 4 to 8. One ad group only | Target CPM |
 | Video views | Skippable in-stream, in-feed, Shorts | Cost per view |
 
 - Some accounts have automated bidding for reach campaigns, a beta. Without it, set Target CPM by hand. It is not available for views campaigns [Google].
-- A bid that is too low leaves budget unspent [Google]. Start from the estimate shown in the campaign setup.
+- A bid that is too low can leave budget unspent [House]. Start from the estimate shown in the campaign setup.
 
 ## Step 3: What counts as a view
 
