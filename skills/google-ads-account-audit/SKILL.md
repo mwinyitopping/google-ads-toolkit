@@ -16,6 +16,8 @@ Read first:
 
 Label claims **[Google]** or **[House]**. Every threshold in this skill is [House] unless marked. Thresholds are prompts to look closer, not verdicts.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Inputs
 
 Minimum: what is running, approximate spend, industry, whether it sells to consumers, businesses or both, and what the user thinks is wrong.

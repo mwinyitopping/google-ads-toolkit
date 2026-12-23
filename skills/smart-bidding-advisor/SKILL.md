@@ -9,6 +9,8 @@ Tell the user which strategy to use, which lever to pull and the exact number to
 
 If a [House] rule conflicts with Google, Google wins. If two Google pages conflict, say so and use the cautious reading. Section 11 lists the known conflicts.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Inputs
 
 Required:

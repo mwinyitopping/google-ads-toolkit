@@ -21,6 +21,8 @@ Nineteen skills that teach Claude to do the working parts of Google Ads, from th
 
 ## The skills
 
+New here? Start with [Business setup](skills/business-setup/SKILL.md). You describe the business once, and every skill below reads it. [How it works](#describe-your-business-once-optional).
+
 | Stage | Skill | Use it when you want to |
 |-|-|-|
 | **Plan** | [Strategy generator](#strategy-generator) | Plan an account from a business and a budget |
@@ -224,7 +226,7 @@ Claude's help page says skills work on every plan. On a Team or Enterprise plan,
 
 **Only want one skill?** Every skill works alone. Download it here and upload it in the same place. If Claude refuses it there, use Customize, then Skills, then the plus button, then Create skill, then Upload a skill.
 
-[Strategy generator](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/google-ads-strategy-generator.zip) · [Conversion tracking planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/conversion-tracking-planner.zip) · [Audience strategy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/audience-strategy-builder.zip) · [Naming convention builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/campaign-naming-convention-builder.zip) · [RSA copy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/rsa-copy-builder.zip) · [Negative keyword builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/negative-keyword-builder.zip) · [AI Max advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/ai-max-advisor.zip) · [Performance Max builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/performance-max-builder.zip) · [Demand Gen builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/demand-gen-builder.zip) · [Shopping and feed optimizer](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/shopping-feed-optimizer.zip) · [YouTube campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/youtube-campaign-planner.zip) · [App campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/app-campaign-planner.zip) · [Travel campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/travel-campaign-planner.zip) · [Local Services Ads planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/local-services-ads-planner.zip) · [Display & Video 360 planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/display-video-360-planner.zip) · [Smart Bidding advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/smart-bidding-advisor.zip) · [Pacing monitor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/pacing-monitor-setup.zip) · [Account audit](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/google-ads-account-audit.zip) · [Incrementality test planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/incrementality-test-planner.zip)
+[Strategy generator](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/google-ads-strategy-generator.zip) · [Conversion tracking planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/conversion-tracking-planner.zip) · [Audience strategy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/audience-strategy-builder.zip) · [Naming convention builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/campaign-naming-convention-builder.zip) · [RSA copy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/rsa-copy-builder.zip) · [Negative keyword builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/negative-keyword-builder.zip) · [AI Max advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/ai-max-advisor.zip) · [Performance Max builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/performance-max-builder.zip) · [Demand Gen builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/demand-gen-builder.zip) · [Shopping and feed optimizer](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/shopping-feed-optimizer.zip) · [YouTube campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/youtube-campaign-planner.zip) · [App campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/app-campaign-planner.zip) · [Travel campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/travel-campaign-planner.zip) · [Local Services Ads planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/local-services-ads-planner.zip) · [Display & Video 360 planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/display-video-360-planner.zip) · [Smart Bidding advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/smart-bidding-advisor.zip) · [Pacing monitor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/pacing-monitor-setup.zip) · [Account audit](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/google-ads-account-audit.zip) · [Incrementality test planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/incrementality-test-planner.zip) · [Business setup](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/business-setup.zip)
 
 ### In Claude Code
 
@@ -234,6 +236,64 @@ Claude's help page says skills work on every plan. On a Team or Enterprise plan,
 ```
 
 Then open the folder with your exports and ask. Six skills use Python on your own computer, so you need Python 3.9 or newer for those. Check with `python3 --version`.
+
+### In Codex, Microsoft Copilot or Gemini
+
+The skills use the open SKILL.md format, which these apps read too. The steps come from each company's own help pages, read on 23 December 2026.
+
+<details>
+<summary><b>Codex</b>: the whole toolkit at once</summary>
+
+1. Open a terminal and paste these two lines. They need the [Codex CLI](https://github.com/openai/codex).
+
+   ```
+   codex plugin marketplace add mwinyitopping/google-ads-toolkit
+   codex plugin add google-ads-toolkit@google-ads-toolkit
+   ```
+
+2. Restart Codex or the ChatGPT desktop app.
+3. Open the folder with your exports and ask. To name a skill, type `$` in the CLI or `@` in the app, then pick it.
+
+The scripts run on your own computer, so you need Python 3.9 or newer. OpenAI says its IDE extension does not support plugins. Sources: [plugins](https://learn.chatgpt.com/docs/plugins), [adding a marketplace](https://developers.openai.com/plugins/build/plugins), [skills](https://learn.chatgpt.com/docs/build-skills).
+
+</details>
+
+<details>
+<summary><b>Microsoft Copilot</b>: one skill at a time, Premium only</summary>
+
+1. Download a skill from the list below. Do not unzip it.
+2. In Copilot, open **Home**, right-click **Agents**, and choose **More agents**.
+3. Open **Add**, choose **Upload skill**, and pick the ZIP.
+4. Check the name and description, then save.
+5. Start a chat, pick the skill under Agents & Skills, attach your export, and ask.
+
+Microsoft says skills need Microsoft Copilot (Premium). It accepts Python scripts, without internet access. You also need permission to open Agents & Skills, so ask your admin if you do not see it. Sources: [adding skills](https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot), [what scripts can do](https://learn.microsoft.com/en-us/plugins/build-copilot-chat-skills).
+
+</details>
+
+<details>
+<summary><b>Gemini</b>: one skill at a time</summary>
+
+1. Download a skill from the list below. Do not unzip it.
+2. On [gemini.google.com](https://gemini.google.com), open **Customize**, then **Skills**.
+3. Click **Create**, then **Upload**. Pick the ZIP, click **Open**, then **Upload**.
+4. Review it and click **Create**.
+5. In a chat, type `/`, pick the skill, attach your export, and ask.
+
+Google says you must be 18 or over and signed in. It says scripts can run, but not ones that need the internet. Sources: [bringing skills from other apps](https://support.google.com/gemini/answer/18977944), [using skills](https://support.google.com/gemini/answer/17094296).
+
+</details>
+
+<details>
+<summary><b>Downloads for Copilot and Gemini</b></summary>
+
+These ZIPs hold the same skills as the ones for Claude, packed the way Copilot and Gemini ask for. Start with Business setup and the one or two you need.
+
+[Strategy generator](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/google-ads-strategy-generator.zip) · [Conversion tracking planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/conversion-tracking-planner.zip) · [Audience strategy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/audience-strategy-builder.zip) · [Naming convention builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/campaign-naming-convention-builder.zip) · [RSA copy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/rsa-copy-builder.zip) · [Negative keyword builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/negative-keyword-builder.zip) · [AI Max advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/ai-max-advisor.zip) · [Performance Max builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/performance-max-builder.zip) · [Demand Gen builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/demand-gen-builder.zip) · [Shopping and feed optimizer](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/shopping-feed-optimizer.zip) · [YouTube campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/youtube-campaign-planner.zip) · [App campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/app-campaign-planner.zip) · [Travel campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/travel-campaign-planner.zip) · [Local Services Ads planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/local-services-ads-planner.zip) · [Display & Video 360 planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/display-video-360-planner.zip) · [Smart Bidding advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/smart-bidding-advisor.zip) · [Pacing monitor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/pacing-monitor-setup.zip) · [Account audit](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/google-ads-account-audit.zip) · [Incrementality test planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/incrementality-test-planner.zip) · [Business setup](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/gemini-copilot/business-setup.zip)
+
+</details>
+
+**Check the numbers.** When a skill uses a script, ask: "Did the script run? Paste its raw output." If it did not run, do not rely on the numbers. Attach `about-business.md` to each new chat, unless the app works in your folder.
 
 ### Why does it mention Python?
 
@@ -260,6 +320,15 @@ The pacing monitor is different. It is a script you paste into Google Ads yourse
 | Your offer, and proof for each claim | Ads and assets |
 
 Take out names, emails and phone numbers first.
+
+### Describe your business once (optional)
+
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+
+- **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
+- **In Claude Code,** it stays in your folder. Start Claude in that folder.
+
+What you say in the chat wins over the file, and Claude points out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
 
 ### Connect your account (optional)
 
@@ -326,6 +395,10 @@ Where Google's own pages disagree, the facts file shows both and says which read
 
 Google edits its pages often. If a decision depends on a fact and the check date is more than 60 days old, open the link again.
 
+## Works with the other toolkits
+
+Campaign names use the same format as [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit), so Google, Meta and LinkedIn can sit in one report. [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit) works across channels: it helps decide how much each one gets and whether it works.
+
 ## Limits
 
 - The pacing script can change real budgets once a person approves. Preview it first and start with one low risk campaign.
@@ -339,7 +412,7 @@ Google edits its pages often. If a decision depends on a fact and the check date
 
 Found a fact that is out of date? Open an issue with the link to the Google page.
 
-To change a shared fact, edit `shared/`, then run `./sync-references.sh`. After any edit to `skills/` or this page, run `python3 build-zips.py`. Tests need Node 20 or newer and Python 3.9 or newer:
+To change a shared fact, edit `shared/`, then run `./sync-references.sh`. `skills/business-setup` and the line about `about-business.md` in each skill are the same in every toolkit, so change them everywhere or not at all. After any edit to `skills/` or this page, run `python3 build-zips.py`. Tests need Node 20 or newer and Python 3.9 or newer:
 
 ```
 node tests/pacing.test.js

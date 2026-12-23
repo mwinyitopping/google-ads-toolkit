@@ -13,6 +13,10 @@ Read first:
 
 Label claims **[Google]** or **[House]**.
 
+If Python cannot run here, say so, and do not make up what the script would print.
+
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Inputs
 
 Required: app and store links, platforms, how the app earns money, monthly budget, countries, in-app events tracked and through which tool (Firebase or an attribution partner), and the last 30 days of installs and events.

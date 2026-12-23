@@ -201,9 +201,33 @@ class Package(unittest.TestCase):
         for skill in (ROOT / "skills").glob("*/SKILL.md"):
             text = skill.read_text()
             self.assertIn(f"name: {skill.parent.name}\n", text)
-            self.assertIn("business-models.md", text)
+            if skill.parent.name != "business-setup":
+                self.assertIn("business-models.md", text)
             for name in re.findall(r"(?:references|scripts)/[\w.-]+\.(?:md|py|js)", text):
                 self.assertTrue((skill.parent / name).exists(), f"{skill}: {name}")
+
+    def test_gemini_and_copilot_zips(self):
+        """Both apps want SKILL.md at the top level of the ZIP."""
+        import zipfile
+        root = Path(ROOT)
+        for skill in root.glob("skills/*/SKILL.md"):
+            self.assertLess(len(skill.read_text(encoding="utf-8")), 20000, skill)
+            with zipfile.ZipFile(root / "downloads/gemini-copilot" / f"{skill.parent.name}.zip") as archive:
+                self.assertEqual(archive.read("SKILL.md"), skill.read_bytes())
+
+    def test_business_file(self):
+        """Every skill reads the business file with the same words, and only the setup skill writes it."""
+        lines = set()
+        for path in ROOT.glob("skills/*/SKILL.md"):
+            text = path.read_text(encoding="utf-8")
+            if path.parent.name == "business-setup":
+                self.assertEqual([p.name for p in path.parent.iterdir()], ["SKILL.md"])
+                continue
+            found = [line for line in text.split("\n") if "about-business.md" in line]
+            self.assertEqual(len(found), 1, path)
+            self.assertLess(text.index(found[0]), text.index("\n## "), path)
+            lines.add(found[0])
+        self.assertEqual(len(lines), 1)
 
     def test_downloads_are_up_to_date(self):
         run = subprocess.run([sys.executable, ROOT / "build-zips.py", "--check"], capture_output=True, text=True)

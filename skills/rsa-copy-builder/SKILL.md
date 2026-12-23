@@ -9,6 +9,10 @@ Write search ads that read well in any combination and stay inside Google's limi
 
 Use only claims the client has given you or that appear on their landing page. Never invent a number, rating, customer count, award or guarantee. Put a clear placeholder such as `[customer count]` where proof is missing, and list it under open items. Never output a placeholder as finished copy.
 
+If Python cannot run here, say so, and do not make up what the script would print.
+
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Inputs
 
 Required: whether it sells to consumers or businesses, the offer, who searches for it and why, 3 to 5 reasons to choose it, one provable fact, the action wanted, and the landing page.

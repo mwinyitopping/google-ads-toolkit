@@ -14,6 +14,10 @@ Read first:
 
 Label claims **[Google]** or **[House]**.
 
+If Python cannot run here, say so, and do not make up what the script would print.
+
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Inputs
 
 Required: business model, monthly budget, primary conversion action and its value, conversions in the last 30 days, target CPA or ROAS, markets, and current Search and Shopping campaigns.
