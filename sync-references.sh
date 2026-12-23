@@ -24,3 +24,4 @@ for name in performance-max-builder demand-gen-builder app-campaign-planner; do
   mkdir -p "skills/$name/scripts"
   cp shared/check_assets.py "skills/$name/scripts/"
 done
+cp shared/form-tools.md skills/conversion-tracking-planner/references/
