@@ -1,6 +1,6 @@
 ---
 name: conversion-tracking-planner
-description: Plan and check Google Ads conversion tracking for ecommerce, B2C leads, B2B leads and local businesses, including which actions are primary, counting, values, enhanced conversions, offline conversion imports from a CRM, consent mode and duplicate checks. Use for setting up or fixing conversions, missing or doubled conversions, lead quality, CRM imports, or choosing what to bid on.
+description: Plan and check Google Ads conversion tracking for ecommerce, B2C leads, B2B leads and local businesses, including which actions are primary, counting, values, enhanced conversions, offline conversion imports from a CRM, consent mode and duplicate checks. Use for setting up or fixing conversions, missing or doubled conversions, lead quality, CRM imports, choosing what to bid on, or connecting HubSpot, Typeform, Calendly, Contact Form 7, WPForms or Marketo.
 ---
 
 # Conversion Tracking Planner
@@ -11,6 +11,7 @@ Read first:
 - `references/campaign-facts.md`, section 8, for tracking rules
 - `references/google-facts.md`, section 5, for import limits and attribution
 - `references/business-models.md` for B2C and B2B differences
+- `references/form-tools.md` when leads or bookings come through HubSpot, Typeform, Calendly, Contact Form 7, WPForms, Marketo Engage or another form tool
 
 Label claims **[Google]** or **[House]**.
 
@@ -60,6 +61,8 @@ Too little volume at the best stage? Move one step earlier, and check each quart
 Every and One follow Google's guidance [Google]. The default for website actions is Every, so lead actions often need changing [Google].
 
 Transaction IDs: up to 64 characters, no personal data. The same ID for the same action counts once [Google]. An ID copied as fixed text into the tag makes every later order disappear, because only the first may count [Google].
+
+**Form and booking tools:** give the steps for their tool from `references/form-tools.md`, with the links, one method per form, and the one submission check at the end of that file. Do not write tracking code for a tool that has a built-in connection.
 
 ## Step 4: Enhanced conversions
 

@@ -206,6 +206,16 @@ class Package(unittest.TestCase):
             for name in re.findall(r"(?:references|scripts)/[\w.-]+\.(?:md|py|js)", text):
                 self.assertTrue((skill.parent / name).exists(), f"{skill}: {name}")
 
+    def test_form_tools_copy_and_sources(self):
+        """The guide sits in the tracking skill, and its links are the tools' and platforms' own pages."""
+        import re
+        text = (ROOT / "shared/form-tools.md").read_text(encoding="utf-8")
+        self.assertEqual((ROOT / "skills/conversion-tracking-planner/references/form-tools.md").read_text(encoding="utf-8"), text)
+        own = ("google.com", "linkedin.com", "facebook.com", "hubspot.com", "typeform.com", "calendly.com",
+               "contactform7.com", "wpforms.com", "wordpress.org", "adobe.com")
+        for host in re.findall(r"\]\(https://([^/)]+)", text):
+            self.assertTrue(host.endswith(own), host)
+
     def test_gemini_and_copilot_zips(self):
         """Both apps want SKILL.md at the top level of the ZIP."""
         import zipfile
