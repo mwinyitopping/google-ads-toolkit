@@ -17,7 +17,7 @@ Nineteen skills that teach Claude to do the working parts of Google Ads, from th
 - **For B2C and B2B.** A store, a local service and a company with a six month sales cycle get different advice, not the same template.
 - **Sourced.** Google's rules link to Google's own pages, checked in December 2026, with the changes dated 2027.
 - **Honest about opinion.** Working rules are labelled as house rules, never passed off as Google's.
-- **Safe with money.** The pacing script changes a budget only after a person approves it.
+- **Safe with money.** The pacing script changes a budget only after a person approves it. The skills tell you to keep Google's auto-apply recommendations off, and to start new Search campaigns with AI Max off.
 
 ## The skills
 

@@ -77,14 +77,14 @@ Check the account against section 1 of the facts file. Flag every item with a da
 
 ### Changes nobody approved
 
-List everything that can change the account without a person approving each change. For each, say what it does, whether it is on and what it changed recently. The client decides what stays on.
+List everything that can change the account without a person approving each change. For each, say what it does, whether it is on and what it changed recently.
 
-- **Auto-apply recommendations**: can change targets, bid strategies, keywords, negatives and ads. Google says it does not increase budgets [Google]
-- **AI Max, final URL expansion and generated assets**: can write ad text and choose landing pages
+- **Auto-apply recommendations**: can change targets, bid strategies, keywords, negatives and ads. Google says it does not increase budgets [Google]. **Always recommend turning it off** [House], and check what it already changed
+- **AI Max, final URL expansion and generated assets**: can write ad text and choose landing pages. If nobody chose AI Max, recommend turning it off or testing it [House]. Check first how many conversions come from AI Max rows. Travel campaigns need it on
 - **Scripts, automated rules and outside tools**: check whether any of them changes budgets, and whether a person approves it first
 - **Google's own moves**: the dated changes above
 
-If the client wants approval for every change, recommend turning auto-apply off. Do not say it is on without seeing the settings or the history.
+Do not say either is on without seeing the settings or the history.
 
 ## Step 4: Search terms
 

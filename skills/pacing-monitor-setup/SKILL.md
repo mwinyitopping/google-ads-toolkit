@@ -67,7 +67,7 @@ For a separate cap per country, brand or client, use one copy of the script and 
 5. Preview again. Compare "Spent" in the log with Google Ads for the 1st to yesterday.
 6. Run it once. Tick one low risk row, run it again, and confirm the new budget in Google Ads.
 7. Turn off older budget scripts, and look for automated rules or tools that change budgets. They do not wait for this approval.
-8. Open Recommendations, Auto-apply settings. Google says auto-apply does not increase budgets, but it can change CPA and ROAS targets without asking [Google], and that moves spend. Decide what stays on.
+8. Open Recommendations, Auto-apply settings, and turn everything off [House]. Google says auto-apply does not increase budgets, but it can change CPA and ROAS targets without asking [Google], and that moves spend.
 9. Set the schedule to Hourly.
 
 To repeat a check on the same day, clear the Last check cell. Update the cap when the monthly budget changes. Anyone who can edit the sheet can approve a change, so limit who can edit it.

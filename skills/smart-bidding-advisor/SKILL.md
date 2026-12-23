@@ -200,4 +200,5 @@ Check tracking before blaming the bidding.
 - Always give a number and show how you got it.
 - Never recommend a value strategy without two different values and the minimum volume.
 - Never invent margins, close rates, client values or lifetime value.
+- Keep auto-apply recommendations off, so a target or bid strategy changes only when a person decides [House].
 - Never call a [House] rule a Google rule.

@@ -5,7 +5,7 @@ description: Decide whether to use AI Max for Search campaigns in Google Ads, se
 
 # AI Max Advisor
 
-AI Max is a set of features inside a Search campaign, not a campaign type. It is on by default in new Search campaigns [Google], so every new campaign needs a decision, not an accident.
+AI Max is a set of features inside a Search campaign, not a campaign type. It is on by default in new Search campaigns [Google], so **turn it off when you create the campaign** [House]. It goes on only when a person decides to, after a test. If it is already on and nobody chose it, recommend turning it off, then follow Step 1.
 
 Read first:
 - `references/google-facts.md`, sections 1 and 2, for dates and the core rules
@@ -26,6 +26,8 @@ Go down the list and stop at the first match.
 
 | Situation | Decision |
 |-|-|
+| New Search campaign | Off at launch [House]. Test it once the campaign has a stable cost per conversion |
+| Search campaign for Travel | On. The travel feed needs it [Google]. Set the controls before launch |
 | Tracking is broken, or the primary action is a page view | Off. Fix tracking |
 | Manual CPC or Maximize Clicks | Off, or change bidding first. Search term matching does not work with Manual CPC [Google] |
 | Limited by budget | Off for now. Google says AI Max is not effective in this state [Google] |
@@ -61,6 +63,8 @@ Watch these:
 Write the text guidelines for the client. Up to 25 term exclusions and 40 messaging restrictions per campaign [Google]. Example of a restriction: "Do not say the service is free. There is a free demo, not a free plan."
 
 ## Step 3: Test it
+
+If AI Max has been on by default and the campaign performs, check first how many conversions come from AI Max rows. Tell the client what may drop when it goes off. An experiment with it on and off is the safer way to decide.
 
 Use an experiment on any campaign that already performs. If the Recommendations page offers the one-click version, it splits traffic 50/50 between the campaign and the same campaign with AI Max [Google].
 
@@ -100,6 +104,7 @@ Many of the AI Max searches may be ones your keywords already caught. Judge the 
 
 ## Rules
 
+- Off is the default. Never leave it on because Google turned it on.
 - Never turn it on where the conversion signal is weak.
 - Never promise an uplift.
 - Never judge AI Max on click volume or click cost.
