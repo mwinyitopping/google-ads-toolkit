@@ -29,6 +29,7 @@ Ask for, last 90 days unless noted:
 6. Landing pages report
 7. Change history, last 30 days
 8. Performance Max: channel performance report and asset groups
+9. Auto-apply: what is on in Recommendations, Auto-apply settings, and its History tab
 
 If a file is missing, say what could not be checked. Do not guess. Menu labels in Google Ads move, so describe the report to export and let the user confirm the path.
 
@@ -73,6 +74,17 @@ Check the account against section 1 of the facts file. Flag every item with a da
 - Local Services Ads: moving into Performance Max with pay per lead, by phase. Download lead history before the move
 - Product images under 500 x 500 pixels: deadline 31 January 2027
 - Finance advertisers in the US or Canada: verification planned for early 2027
+
+### Changes nobody approved
+
+List everything that can change the account without a person approving each change. For each, say what it does, whether it is on and what it changed recently. The client decides what stays on.
+
+- **Auto-apply recommendations**: can change targets, bid strategies, keywords, negatives and ads. Google says it does not increase budgets [Google]
+- **AI Max, final URL expansion and generated assets**: can write ad text and choose landing pages
+- **Scripts, automated rules and outside tools**: check whether any of them changes budgets, and whether a person approves it first
+- **Google's own moves**: the dated changes above
+
+If the client wants approval for every change, recommend turning auto-apply off. Do not say it is on without seeing the settings or the history.
 
 ## Step 4: Search terms
 
@@ -150,7 +162,7 @@ Keep: at or near target with clean tracking. Fix: right intent, wrong setup. Pau
 
 5. **Findings by step**: evidence, fix, label
 6. **Wasted spend** table with the period, the method and what could not be seen
-7. **2027 deadlines** that apply
+7. **2027 deadlines** that apply, and what can change without approval
 8. **Order of work**: tracking, then waste, then bidding, then structure
 9. **Not checked**, and why
 

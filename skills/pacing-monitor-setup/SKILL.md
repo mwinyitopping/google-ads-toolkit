@@ -24,7 +24,7 @@ Example: cap $12,000, spent $7,900 through 16 January. Even pace is $6,194, so s
 
 Give all three, then the new budget for each campaign. Dividing by the days left matches how Google paces a budget that changes mid-month [Google].
 
-- Google can spend up to 2 times the daily budget in one day [Google], so one high day is normal.
+- Google can spend up to 2 times the daily budget in one day [Google], so one high day is normal. Campaigns that pay for conversions have no daily limit [Google], so a budget cannot hold them to a cap.
 - An ad schedule does not lower what Google can spend in the month [Google]. Change the budget instead.
 - An equal cut is only the starting point. If cost per sale is known, cut the weakest campaign more and keep the same total.
 - Low budgets on a campaign with a target can also hurt results. If the target controls spend and there is no fixed cap, ask whether a cut is needed at all.
@@ -66,7 +66,9 @@ For a separate cap per country, brand or client, use one copy of the script and 
 4. In the Settings tab, type the monthly cap as a plain number.
 5. Preview again. Compare "Spent" in the log with Google Ads for the 1st to yesterday.
 6. Run it once. Tick one low risk row, run it again, and confirm the new budget in Google Ads.
-7. Set the schedule to Hourly.
+7. Turn off older budget scripts, and look for automated rules or tools that change budgets. They do not wait for this approval.
+8. Open Recommendations, Auto-apply settings. Google says auto-apply does not increase budgets, but it can change CPA and ROAS targets without asking [Google], and that moves spend. Decide what stays on.
+9. Set the schedule to Hourly.
 
 To repeat a check on the same day, clear the Last check cell. Update the cap when the monthly budget changes. Anyone who can edit the sheet can approve a change, so limit who can edit it.
 
@@ -78,6 +80,7 @@ To repeat a check on the same day, clear the Last check cell. Update the cap whe
 - A row is skipped if the live budget changed, or the campaign was paused, moved or given a shared budget.
 - A raise over 20% is refused, also if someone edits the sheet. Cuts have no limit, because the cap comes first.
 - Shared budgets and campaign total budgets are counted but never changed. The email names them.
+- It changes daily budgets and nothing else.
 - The script never pauses a campaign. If the cap is already spent, it says so and a person decides.
 
 A budget change does not start the Learning status, but results can still move after a large one [Google]. For Demand Gen, keep raises to 15% and budgets at 5 USD a day or more [Google].
