@@ -65,6 +65,7 @@ Already in force by December 2026:
 - For most campaigns Google can spend up to 2 times the average daily budget in a day, and up to 30.4 times in a month. Pay for conversions campaigns, and Performance Max with pay per lead, have no daily limit. [Spending limits](https://support.google.com/google-ads/answer/10486637)
 - After a mid-month change, the rest of the month paces to the new daily budget times the calendar days left. An ad schedule does not reduce that amount. [Spending limits](https://support.google.com/google-ads/answer/10486637)
 - For growth, a November 2026 Think with Google article suggests a daily budget of about 4 times projected average daily spend, so the target controls spend and the budget does not. For retail holidays the Help Center suggests 3 times expected spend. [Think with Google](https://business.google.com/en-all/think/search-and-video/uncap-growth-ai-search-predictable-roi/), [Holidays](https://support.google.com/google-ads/answer/15624876)
+- Google can apply some of its recommendations by itself, without approval of each change, if auto-apply is turned on for the account. They include CPA and ROAS targets, bid strategies, keywords, removing conflicting negative keywords, audiences, ads and conversion tracking upgrades. Google says auto-apply does not increase budgets. The list, the history and the off switch are under Recommendations, Auto-apply settings. [Auto-apply](https://support.google.com/google-ads/answer/10279006), [Manage it](https://support.google.com/google-ads/answer/10276359)
 
 ## 5. Conversion data
 

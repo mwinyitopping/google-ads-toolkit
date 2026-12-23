@@ -116,7 +116,9 @@ Write three themes per non-brand Search campaign, with 4 to 6 keyword ideas each
 2. Solution: people naming the category
 3. Ready to buy: comparison, price, demo, near me, buy
 
-Decide AI Max per campaign and write down why. It is on by default in new Search campaigns [Google]. Set brand exclusions, URL exclusions and text guidelines before launch if it stays on [House].
+Launch every Search campaign with AI Max off [House]. Google turns it on by default in new ones [Google], so make turning it off a setup step. Plan a test for a later phase if the conversion signal is trusted. Search campaigns for Travel are the exception, because the feed needs it.
+
+Keep auto-apply recommendations off [House]. Add this to the setup steps too: Recommendations, Auto-apply settings.
 
 ## Step 6: Check the calendar and policy
 

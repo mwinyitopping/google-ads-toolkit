@@ -75,6 +75,26 @@ Break-even ROAS = 1 / gross margin
 
 One target across both sells the low margin products at a loss.
 
+**Give low margin products their own target from the first day** [House]. Break-even is the floor, not the target:
+
+1. Work out break-even for every product. Sort them into two or three margin groups.
+2. Set each target above the highest break-even in its group. About 20% above is a start. Example: break-even 286% gives a target of about 340%.
+3. A product that cannot reach its target goes into its own campaign with a higher target, or out of ads until the price or cost changes. Name these products.
+4. With only a few products, two groups at most. If one campaign has to hold everything, use the target that protects the low margin products, or leave those out, and say what that costs in volume.
+
+An average break-even is only right for the real sales mix. Weight it by sales, not by number of products.
+
+**Sale days.** A discount comes straight out of the margin, so work out the target again:
+
+```
+Break-even ROAS in a sale = (1 - discount) / (margin - discount)
+40% margin, 20% off: 0.80 / 0.20 = 400%, up from 250%
+```
+
+- If the discount is as large as the margin, every sale loses money before the ad cost. Keep that product out of ads.
+- Give a dated plan: sale price in the feed with its start and end date, budget, target for the sale, and the date everything goes back.
+- The higher target protects profit but limits volume. If the user wants volume, show the loss per order they accept.
+
 ## Step 4: Choose the campaign type
 
 | | Standard Shopping | Performance Max with a feed |
@@ -115,9 +135,10 @@ Weekly: disapprovals, price mismatches, products with spend and no sales. Monthl
 2. **Fix list** in order
 3. **Titles**: ID, old, new, characters, and which attribute to use
 4. **Labels** with the rule for each value
-5. **Campaign structure** with target per group and the margin math
-6. **2027 image list**
-7. **Open items**
+5. **Campaign structure** with a target per margin group, the margin math, and the products to hold back
+6. **Sale plan** with dates, if a sale or peak is within 8 weeks
+7. **2027 image list**
+8. **Open items**
 
 ## Rules
 

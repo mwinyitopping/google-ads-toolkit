@@ -6,7 +6,7 @@ How to choose and run each campaign type. Checked December 2026. [Google] lines 
 
 | Goal | Start with | Add when |
 |-|-|-|
-| Capture existing demand | Search, with AI Max if there is a trusted conversion signal | From day one |
+| Capture existing demand | Search, with AI Max off at launch | From day one |
 | Sell products from a feed | Standard Shopping or Performance Max | The feed is approved and purchase values are correct |
 | Reach more demand across Google | Performance Max | Conversions reflect real business value |
 | Create demand | Demand Gen | Search is not budget-limited and there is image or video creative |
@@ -18,10 +18,15 @@ How to choose and run each campaign type. Checked December 2026. [Google] lines 
 
 [House] Do not open a second campaign type until the first one has a stable cost per conversion and is not starved of budget.
 
+## Google's automatic changes
+
+- Keep auto-apply recommendations off in every account. Turn off any that are on, under Recommendations, Auto-apply settings. [House]
+- Read recommendations as ideas. A person checks each one against the account's own numbers and applies it by hand, or dismisses it. [House]
+
 ## Search and AI Max
 
-- AI Max is on by default for new Search campaigns. Decide on purpose, do not accept it by accident. [Google]
-- It needs conversion-based bidding. Without a trusted conversion signal, turn it off and use exact and phrase match. [Google] for the requirement, [House] for the fallback.
+- Google turns AI Max on by default in new Search campaigns [Google]. Turn it off when the campaign is created. Turn it on only when a person decides to, after a test. [House] The one exception is Search campaigns for Travel, which need it on.
+- It needs conversion-based bidding. Until that is in place, use exact and phrase match. [Google] for the requirement, [House] for the fallback.
 - Before turning it on: check the primary conversion action, add brand exclusions if a separate brand campaign exists, exclude URLs that should never get ad traffic (careers, support, login), and write text guidelines. [House]
 - Turn final URL expansion off where every ad must land on an approved page. [House]
 - Put legal text in a text disclaimer. It shows with final URL expansion on, while pins may not. [Google]
