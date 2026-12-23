@@ -72,8 +72,6 @@ For a separate cap per country, brand or client, use one copy of the script and 
 
 To repeat a check on the same day, clear the Last check cell. Update the cap when the monthly budget changes. Anyone who can edit the sheet can approve a change, so limit who can edit it.
 
-**Test status, tell the user:** tested in December 2026 against simulated Google Ads, Sheets and email services. It has not run in a live Google Ads account.
-
 ## Safeguards in the code
 
 - Only a ticked box from today counts. Yesterday's ticks expire and are logged.

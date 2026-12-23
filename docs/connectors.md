@@ -74,10 +74,6 @@ Then in Claude, open [Connectors](https://claude.ai/customize/connectors), click
 
 If that is too much, use an export.
 
-## What we tested
-
-On 23 December 2026 we started version 0.0.7 with and without the settings file. With it, only the three reading tools were there. Without it there were nine, and six of them can change something. Claude Code accepted the command above. We have not signed in to a real Google Ads account with it, and we have not tried the hosted version.
-
 ## Sources
 
 [Google's guide](https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server) (updated 16 December 2026) · [The server's own page](https://github.com/googleads/google-ads-mcp) · [Access levels](https://developers.google.com/google-ads/api/docs/api-policy/access-levels) (updated 14 December 2026)

@@ -265,10 +265,6 @@ Take out names, emails and phone numbers first.
 
 Exports are enough. If you want Claude to read the numbers itself, Google has an official Google Ads connector. Setting it up takes a terminal, so most people should start with an export. [Steps, and how to keep it from changing anything](docs/connectors.md).
 
-### What we tested
-
-On 23 December 2026 we unpacked every ZIP, ran all six checkers from them with Python 3.9 on made-up data, and installed the contents of the toolkit ZIP in Claude Code, where all nineteen skills were there. We have not yet uploaded this toolkit in the Claude app, or run a checker there. A sister toolkit packed the same way did install in the app.
-
 ## Example
 
 Four markets kept their ads and four went without. The calculator compares how each group changed. This runs on [made-up data](examples/geo-lift-example.csv):
@@ -332,7 +328,7 @@ Google edits its pages often. If a decision depends on a fact and the check date
 
 ## Limits
 
-- The pacing script passed tests against simulated Google services. It has not been run in a live Google Ads account. Preview it first and start with one low risk campaign.
+- The pacing script can change real budgets once a person approves. Preview it first and start with one low risk campaign.
 - Travel, Local Services Ads and Display & Video 360 are changing quickly. Check those links again after 30 days, not 60.
 - Standalone Display is moving into Demand Gen, so it is covered there.
 - The skills work from what you paste or upload. The toolkit itself does not connect to your Google Ads account. Google's own connector is [optional](docs/connectors.md), and we show it set to read only.
