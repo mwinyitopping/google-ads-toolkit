@@ -110,7 +110,7 @@ Before renaming:
 
 A rename is not among the changes Google lists as starting the Learning status. That is what Google's page supports. It does not state in words that a rename is safe.
 
-The pacing scripts in pacing-monitor-setup find campaigns by ID, so a rename does not break them. Scripts that look up campaigns by name will break.
+The pacing script in pacing-monitor-setup finds campaigns by ID, so a rename does not break it, unless its `campaignNameContains` setting is used. Scripts that look up campaigns by name will break.
 
 ## Output
 

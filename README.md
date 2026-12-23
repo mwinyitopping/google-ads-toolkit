@@ -17,7 +17,7 @@ Nineteen skills that teach Claude to do the working parts of Google Ads, from th
 - **For B2C and B2B.** A store, a local service and a company with a six month sales cycle get different advice, not the same template.
 - **Sourced.** Google's rules link to Google's own pages, checked in December 2026, with the changes dated 2027.
 - **Honest about opinion.** Working rules are labelled as house rules, never passed off as Google's.
-- **Safe with money.** The pacing scripts change a budget only after a person approves it.
+- **Safe with money.** The pacing script changes a budget only after a person approves it.
 
 ## The skills
 
@@ -39,7 +39,7 @@ Nineteen skills that teach Claude to do the working parts of Google Ads, from th
 | | [Local Services Ads planner](#local-services-ads-planner) | Pay per lead, and prepare for the move to Performance Max |
 | | [Display & Video 360 planner](#display--video-360-planner) | Decide if you need it, then plan it |
 | **Run** | [Smart Bidding advisor](#smart-bidding-advisor) | Pick a bid strategy and the number to set |
-| | [Pacing monitor](#pacing-monitor) | Keep spend on a monthly target, with approval for every change |
+| | [Pacing monitor](#pacing-monitor) | Keep spend inside a monthly cap, with approval for every change |
 | **Check** | [Account audit](#account-audit) | Find what is wrong and what to fix first |
 | | [Incrementality test planner](#incrementality-test-planner) | Prove whether ads cause extra sales |
 
@@ -181,9 +181,9 @@ Nineteen skills that teach Claude to do the working parts of Google Ads, from th
 
 > **Ask:** Set up pacing alerts for my account. I want to approve every budget change.
 
-**You get** two Google Ads scripts and a Google Sheet setup. The first compares spend with your monthly target and suggests changes. The second applies only the rows a person approved that day.
+**You get** the daily budgets that fit your cap, one Google Ads script and a Google Sheet setup. Each morning the script checks the whole account against the cap and proposes changes. It applies only the rows a person ticks.
 
-[Read the skill](skills/pacing-monitor-setup/SKILL.md) · [Monitor script](skills/pacing-monitor-setup/scripts/pacing-monitor.js) · [Approval script](skills/pacing-monitor-setup/scripts/approval-executor.js)
+[Read the skill](skills/pacing-monitor-setup/SKILL.md) · [Script](skills/pacing-monitor-setup/scripts/pacing-approval.js)
 
 ### Check
 
@@ -279,7 +279,7 @@ Google edits its pages often. If a decision depends on a fact and the check date
 
 ## Limits
 
-- The pacing scripts passed tests against simulated Google services. They have not been run in a live Google Ads account. Preview them first and start with one low risk campaign.
+- The pacing script passed tests against simulated Google services. It has not been run in a live Google Ads account. Preview it first and start with one low risk campaign.
 - Travel, Local Services Ads and Display & Video 360 are changing quickly. Check those links again after 30 days, not 60.
 - Standalone Display is moving into Demand Gen, so it is covered there.
 - The skills work from what you paste or upload. They do not connect to your Google Ads account.
