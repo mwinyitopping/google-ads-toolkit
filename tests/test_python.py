@@ -212,7 +212,8 @@ class Package(unittest.TestCase):
         text = (ROOT / "shared/form-tools.md").read_text(encoding="utf-8")
         self.assertEqual((ROOT / "skills/conversion-tracking-planner/references/form-tools.md").read_text(encoding="utf-8"), text)
         own = ("google.com", "linkedin.com", "facebook.com", "hubspot.com", "typeform.com", "calendly.com",
-               "contactform7.com", "wpforms.com", "wordpress.org", "adobe.com")
+               "contactform7.com", "wpforms.com", "wordpress.org", "adobe.com",
+               "microsoft.com", "zapier.com")
         for host in re.findall(r"\]\(https://([^/)]+)", text):
             self.assertTrue(host.endswith(own), host)
 

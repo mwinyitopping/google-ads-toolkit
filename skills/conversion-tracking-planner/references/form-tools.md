@@ -125,6 +125,46 @@ Must the visitor stay on the page? Then a developer is needed. Ask them to use t
 
 **LinkedIn Ads, later stages.** Adobe's list of ad connections shows audiences for LinkedIn, not conversions. [Adobe](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/ad-network-integrations/understanding-ad-network-integrations)
 
+### How the click ID gets into Marketo
+
+A click ID is a code the ad platform adds to your page address when someone clicks an ad. Google's is `gclid`. LinkedIn's is `li_fat_id`. If the form saves it on the person's record, you can later tell the platform which click became a qualified lead or a sale.
+
+Marketo does not pick up either code until you add a field for it. The ad platform documents the code, and Adobe documents the form field. Neither describes the whole route, so test it as shown below.
+
+**Set up the fields, once for each platform**
+
+1. **Admin**, **Field Management**, **New Custom Field**. Make one text field for each code, such as `Google Click ID` and `LinkedIn Click ID`. The name cannot be changed later. If a CRM syncs with Marketo and needs the code too, create the field in the CRM and it appears in Marketo. [Adobe](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/administration/field-management/create-a-custom-field-in-marketo)
+2. Add the field to the form and make it hidden.
+3. Select it and click **Edit** next to **Autofill**. Choose where the value comes from, using the table, and enter the **Parameter Name** exactly as shown.
+4. **Save**, **Finish**, then **Approve and Close**. [Adobe](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/forms/form-fields/set-a-hidden-form-field-value)
+
+| | Google | LinkedIn |
+|-|-|-|
+| Turn on first | **Admin**, **Account settings**, **Auto-tagging** [Google](https://support.google.com/google-ads/answer/3095550) | **Enhanced conversion tracking** for the Insight Tag in Campaign Manager [LinkedIn](https://learn.microsoft.com/en-us/linkedin/marketing/conversions/enabling-first-party-cookies?view=li-lms-2026-11) |
+| Form is on the page the ad opens | **URL Parameter**, `gclid` | **URL Parameter**, `li_fat_id` |
+| Form is on a later page | Needs a developer, see below | **Cookie Value**, `li_fat_id`. The Insight Tag must be on the site |
+| How long the code is kept in the browser | 90 days with Google's script | 30 days from the latest ad click |
+
+**Google, when the form is on a later page.** **URL Parameter** reads only the address of the page the person is on, so the code is gone once they click through. Google publishes a [script](https://support.google.com/google-ads/answer/7012522) that remembers it for 90 days and fills the hidden field. It fills fields once, when the page loads. A Marketo form can appear after that, so ask a developer to check the timing, or to save the code in a cookie that **Cookie Value** can read.
+
+**Send the later stage back**
+
+- **Google:** store the code exactly as it arrived, because capital letters matter. Send it with the person's email and the stage through Data Manager. Google's limit is 90 days after the click for click ID imports.
+- **Google, with the built-in connection above:** Adobe's setup pages ask only for auto-tagging. They do not say how the connection finds the click, or whether it reads a field you made. Ask Adobe before you rely on your own field for it.
+- **LinkedIn:** LinkedIn matches the person by hashed email, by `li_fat_id`, or both, and recommends sending both. [LinkedIn](https://learn.microsoft.com/en-us/linkedin/marketing/conversions/conversions-faq?view=li-lms-2026-10) Saving the code in Marketo sends nothing by itself. There are two ways to send it:
+  - **Zapier** connects Marketo to LinkedIn Conversions. Its action has fields for email and **First Party Cookie ID**. That looks like the place for `li_fat_id`, but Zapier does not say so, so confirm it with Zapier. [Zapier](https://zapier.com/apps/marketo/integrations/linkedin-conversions)
+  - **A developer** sends it through LinkedIn's Conversions API, where the code goes in as `LINKEDIN_FIRST_PARTY_ADS_TRACKING_UUID`. A Marketo [webhook](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/webhooks/webhooks) in a trigger campaign can start it when the stage changes.
+- **LinkedIn Lead Gen Forms:** the person never visits your site, so there is no `li_fat_id` to save. LinkedIn accepts its own lead ID instead, or the hashed email.
+
+**Test it**
+
+1. Open the page with `?gclid=TeSt123` at the end of the address, or `?li_fat_id=TeSt123`. If the address already has a `?`, use `&` instead.
+2. Submit the form with test details, then open the person in Marketo. The field should show `TeSt123`, with the same capitals.
+3. If the form is on a later page, start on the ad's page and click through before you submit. For LinkedIn, also do this with a real ad click, because the cookie is set by LinkedIn's tag.
+4. Delete the test person. Never send a test code to an ad platform.
+
+A click ID can point to one person. Save it only if the visitor's cookie choice and your privacy policy allow it.
+
 ## Check that one submission counts once
 
 Do this for each form and each platform.
