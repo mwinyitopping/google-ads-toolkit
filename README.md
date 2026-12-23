@@ -3,7 +3,7 @@
 <p align="center">
   <a href="#the-skills">Skills</a> ·
   <a href="#b2c-or-b2b">B2C and B2B</a> ·
-  <a href="#install">Install</a> ·
+  <a href="#how-to-use-this">How to use this</a> ·
   <a href="#example">Example</a> ·
   <a href="#what-changes-in-2027">2027 dates</a> ·
   <a href="#google-rule-or-house-rule">Sources</a> ·
@@ -203,18 +203,71 @@ Nineteen skills that teach Claude to do the working parts of Google Ads, from th
 
 [Read the skill](skills/incrementality-test-planner/SKILL.md) · [Calculator](skills/incrementality-test-planner/scripts/geo_lift.py)
 
-## Install
+<a id="install"></a>
 
-**Claude Code.** Run these two commands inside Claude Code:
+## How to use this
+
+You do not write code. You install it once, then ask questions in plain words.
+
+### In the Claude app (web or desktop)
+
+Nothing to install on your computer.
+
+1. **Download** [google-ads-toolkit.zip](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/google-ads-toolkit.zip). Do not unzip it. If your browser unzips it for you (Safari can), zip the folder again.
+2. **Let Claude run code.** In Claude, open Settings, then Capabilities, and turn on "Code execution and file creation". Newer versions call it "Create and edit files".
+3. **Add the toolkit.** Open [Plugins](https://claude.ai/customize/plugins), click **Add**, then **Upload plugin**, and choose the ZIP. If you see **Customize** in the sidebar, Plugins is inside it.
+4. **Start a chat**, attach your export if you have one, and ask. For example: "Here are my search terms from the last 90 days. Which ones should I block?"
+
+Claude picks the right skill by itself. If it does not, name it: "Use negative-keyword-builder."
+
+Claude's help page says skills work on every plan. On a Team or Enterprise plan, an owner may have to allow it. [Claude's own instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude), read on 23 December 2026.
+
+**Only want one skill?** Every skill works alone. Download it here and upload it in the same place. If Claude refuses it there, use Customize, then Skills, then the plus button, then Create skill, then Upload a skill.
+
+[Strategy generator](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/google-ads-strategy-generator.zip) · [Conversion tracking planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/conversion-tracking-planner.zip) · [Audience strategy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/audience-strategy-builder.zip) · [Naming convention builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/campaign-naming-convention-builder.zip) · [RSA copy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/rsa-copy-builder.zip) · [Negative keyword builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/negative-keyword-builder.zip) · [AI Max advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/ai-max-advisor.zip) · [Performance Max builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/performance-max-builder.zip) · [Demand Gen builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/demand-gen-builder.zip) · [Shopping and feed optimizer](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/shopping-feed-optimizer.zip) · [YouTube campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/youtube-campaign-planner.zip) · [App campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/app-campaign-planner.zip) · [Travel campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/travel-campaign-planner.zip) · [Local Services Ads planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/local-services-ads-planner.zip) · [Display & Video 360 planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/display-video-360-planner.zip) · [Smart Bidding advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/smart-bidding-advisor.zip) · [Pacing monitor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/pacing-monitor-setup.zip) · [Account audit](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/google-ads-account-audit.zip) · [Incrementality test planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/incrementality-test-planner.zip)
+
+### In Claude Code
 
 ```
 /plugin marketplace add mwinyitopping/google-ads-toolkit
 /plugin install google-ads-toolkit@google-ads-toolkit
 ```
 
-**One skill only.** Copy its folder from `skills/` into `~/.claude/skills/`. Every skill works alone.
+Then open the folder with your exports and ask. Six skills use Python on your own computer, so you need Python 3.9 or newer for those. Check with `python3 --version`.
 
-Then ask in plain words. Claude picks the skill that fits.
+### Why does it mention Python?
+
+Most of these skills are written advice and need no code. Six come with a small checker written in Python, because AI models can slip when they count characters or do statistics in their head:
+
+| Skill | What the checker does |
+|-|-|
+| RSA copy builder | Counts characters in every headline and description |
+| Performance Max, Demand Gen and App | Checks asset counts and lengths against Google's limits |
+| Shopping and feed optimizer | Finds missing or broken fields in a product feed |
+| Incrementality test planner | Works out the lift from a test |
+
+Claude runs them for you. In the app they run on Claude's side. They work only on the files you give them, need nothing else installed, and never go online.
+
+The pacing monitor is different. It is a script you paste into Google Ads yourself, and it changes a budget only after a person ticks the row.
+
+### What to bring
+
+| You need | For |
+|-|-|
+| An export from Google Ads, as CSV: campaigns, search terms or conversions | Audit, negatives, bidding |
+| Your budget, margin, or what a customer is worth | Strategy, bidding, Shopping |
+| Your product feed | Shopping |
+| Your offer, and proof for each claim | Ads and assets |
+
+Take out names, emails and phone numbers first.
+
+### Connect your account (optional)
+
+Exports are enough. If you want Claude to read the numbers itself, Google has an official Google Ads connector. Setting it up takes a terminal, so most people should start with an export. [Steps, and how to keep it from changing anything](docs/connectors.md).
+
+### What we tested
+
+On 23 December 2026 we unpacked every ZIP, ran all six checkers from them with Python 3.9 on made-up data, and installed the contents of the toolkit ZIP in Claude Code, where all nineteen skills were there. We have not yet uploaded this toolkit in the Claude app, or run a checker there. A sister toolkit packed the same way did install in the app.
 
 ## Example
 
@@ -282,7 +335,7 @@ Google edits its pages often. If a decision depends on a fact and the check date
 - The pacing script passed tests against simulated Google services. It has not been run in a live Google Ads account. Preview it first and start with one low risk campaign.
 - Travel, Local Services Ads and Display & Video 360 are changing quickly. Check those links again after 30 days, not 60.
 - Standalone Display is moving into Demand Gen, so it is covered there.
-- The skills work from what you paste or upload. They do not connect to your Google Ads account.
+- The skills work from what you paste or upload. The toolkit itself does not connect to your Google Ads account. Google's own connector is [optional](docs/connectors.md), and we show it set to read only.
 - This is advertising advice, not legal or compliance review.
 - Independent work, not made or endorsed by Google. Google Ads is a trademark of Google LLC.
 
@@ -290,7 +343,7 @@ Google edits its pages often. If a decision depends on a fact and the check date
 
 Found a fact that is out of date? Open an issue with the link to the Google page.
 
-To change a shared fact, edit `shared/`, then run `./sync-references.sh`. Tests need Node 20 or newer and Python 3.9 or newer:
+To change a shared fact, edit `shared/`, then run `./sync-references.sh`. After any edit to `skills/` or this page, run `python3 build-zips.py`. Tests need Node 20 or newer and Python 3.9 or newer:
 
 ```
 node tests/pacing.test.js

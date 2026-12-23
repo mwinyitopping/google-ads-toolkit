@@ -205,6 +205,10 @@ class Package(unittest.TestCase):
             for name in re.findall(r"(?:references|scripts)/[\w.-]+\.(?:md|py|js)", text):
                 self.assertTrue((skill.parent / name).exists(), f"{skill}: {name}")
 
+    def test_downloads_are_up_to_date(self):
+        run = subprocess.run([sys.executable, ROOT / "build-zips.py", "--check"], capture_output=True, text=True)
+        self.assertEqual(run.returncode, 0, run.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()
