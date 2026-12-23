@@ -23,7 +23,8 @@ How to choose and run each campaign type. Checked December 2026. [Google] lines 
 - AI Max is on by default for new Search campaigns. Decide on purpose, do not accept it by accident. [Google]
 - It needs conversion-based bidding. Without a trusted conversion signal, turn it off and use exact and phrase match. [Google] for the requirement, [House] for the fallback.
 - Before turning it on: check the primary conversion action, add brand exclusions if a separate brand campaign exists, exclude URLs that should never get ad traffic (careers, support, login), and write text guidelines. [House]
-- Turn final URL expansion off where every ad must land on an approved page or pinned text must always show. [Google] says pins may not be used when it is on.
+- Turn final URL expansion off where every ad must land on an approved page. [House]
+- Put legal text in a text disclaimer. It shows with final URL expansion on, while pins may not. [Google]
 - Test it with a Google Ads experiment before rolling it out on a campaign that already performs. [House]
 - For the first month, read the AI Max rows in the search terms report every week. [House]
 

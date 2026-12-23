@@ -54,7 +54,7 @@ The B2C and B2B columns are [House]. The levels are [Google].
 
 Watch these:
 - "URL contains" matches whole words between separators, not parts of words. Excluding `auto` does not block `automation`, and `FAQ` does not block `faqs` [Google]. List each form.
-- With final URL expansion or URL inclusions on, pinned text may not show [Google]. If a legal line must always show, turn both off.
+- With final URL expansion or URL inclusions on, pinned text may not show [Google]. If a legal line must always show, add it as a text disclaimer, which Google says works with final URL expansion on [Google]. The limits are in `references/google-facts.md`, section 6.
 - Turning AI Max off also turns off its controls, including brand exclusions [Google]. Check brand coverage the same day.
 - A static tracking URL without `{lpurl}` can send people to the wrong page [Google]. Test the template before turning on final URL expansion.
 
