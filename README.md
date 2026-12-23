@@ -265,7 +265,7 @@ Take out names, emails and phone numbers first.
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
@@ -336,6 +336,10 @@ A lot of paid search advice presents a habit as a Google rule. These skills keep
 Where Google's own pages disagree, the facts file shows both and says which reading is used.
 
 Google edits its pages often. If a decision depends on a fact and the check date is more than 60 days old, open the link again.
+
+## Works with the other toolkits
+
+Campaign names use the same format as [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit), so Google, Meta and LinkedIn can sit in one report. [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit) works across channels: it helps decide how much each one gets and whether it works.
 
 ## Limits
 

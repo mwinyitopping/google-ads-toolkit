@@ -9,6 +9,8 @@ Attribution shows which ads were present before a sale. It does not show whether
 
 Read `references/google-facts.md`, sections 10 and 11. **[Google]** marks what those pages support. **[House]** marks this skill's rules. Read `references/business-models.md` for what changes between B2C and B2B.
 
+If Python cannot run here, say so, and do not make up what the script would print.
+
 If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
 
 ## Inputs
