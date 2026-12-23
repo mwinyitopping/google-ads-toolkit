@@ -36,7 +36,7 @@ If the ad group has one landing page, say that a second URL is needed to follow 
 
 ## Headline plan
 
-Aim for 15 different headlines. If you can only write 11 good ones, deliver 11 and say what information would unlock the rest. Padding makes the ad worse.
+Write 15 different headlines. Before stopping short, use every fact once, then the search in other natural words, who it is for, the worry each fact removes, and two facts together. Do not repeat one fact in new words and do not invent one. If facts still run out, deliver what is good and say what information would unlock the rest.
 
 | Group | Count | Covers |
 |-|-|-|
@@ -56,7 +56,7 @@ Description plan: outcome with action, main objection answered, proof, who it is
 2. Read random sets of three headlines together. Fix pairs that repeat or contradict each other, such as two different prices.
 3. Specific beats clever. "Quotes in 24 Hours" beats "Fast Service", if it is true.
 4. Vary the length. Mix short headlines with ones close to 30.
-5. Keep must-read information out of positions that may not show. If it is legally required, pin it.
+5. Keep must-read information out of positions that may not show. If it is legally required, use a text disclaimer (see below).
 6. No superlatives without proof on the landing page.
 
 ## Policy check
@@ -66,11 +66,19 @@ Description plan: outcome with action, main objection answered, proof, who it is
 - Comparative claims need support on the landing page.
 - Finance, healthcare, legal, housing, employment, alcohol and gambling have extra rules. Flag the ad for review. Do not state that it is compliant.
 
-## Pinning
+## Legal text and pinning
 
-Pin only what must appear, such as a legal line. Pin to Headline 1, Headline 2 or Description 1, because the other positions may not show [Google]. Pin 2 or 3 alternatives to the same position when you can.
+**Legal text:** use a text disclaimer, not only a pin. It is a campaign asset of up to 90 characters that Google guarantees in the description of every responsive search ad in the campaign, also when AI Max and final URL expansion are on [Google]. Tell the client:
+1. Save the ad and pause it. A disclaimer can be added only once the campaign and an ad exist.
+2. Go to Campaigns, Assets, the plus button, Text disclaimer. Paste the exact legal line.
+3. Turn the ad on when the disclaimer is approved. If it is ever disapproved, the ads can run without it, so check its status.
+4. Pin the same line to Description 1 as a fallback. The disclaimer replaces it while active, so nothing shows twice.
 
-If AI Max is on with final URL expansion or URL inclusions, pins may be ignored [Google]. For regulated copy, tell the client to turn those off, and set text guidelines for generated text.
+Every other ad in the campaign gets the line too. Keep it short, because Google says it can be cut in rare cases.
+
+**Other text:** pin only what must appear. Pin to Headline 1, Headline 2 or Description 1, because the other positions may not show [Google]. Pin 2 or 3 alternatives to the same position when you can.
+
+If AI Max is on with final URL expansion or URL inclusions, pins may be ignored [Google]. A disclaimer covers the legal line. It does not control what generated text says, so for regulated offers also set text guidelines, or turn text customization off if every word needs approval. That also turns final URL expansion off.
 
 ## By campaign type [House]
 
@@ -119,6 +127,7 @@ DESCRIPTIONS
 ...
 PATHS: [path1] / [path2]
 PINS: none, or text and position with the reason
+TEXT DISCLAIMER: none, or the exact line and its count
 ```
 
 Then:

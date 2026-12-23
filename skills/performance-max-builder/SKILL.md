@@ -78,7 +78,7 @@ Copy by model [House]:
 
 ## Step 4: Signals and controls
 
-- **Search themes**: up to 25 per asset group [Google]. They have the same priority as phrase and broad keywords. An identical exact match keyword in Search wins [Google]. Use them for what the page does not say: B2B category names, competitors' category words, use cases.
+- **Search themes**: up to 50 per asset group [Google]. A short list of terms with buying intent is better than filling the limit [House]. They have the same priority as phrase and broad keywords. An identical exact match keyword in Search wins [Google]. Use them for what the page does not say: B2B category names, competitors' category words, use cases.
 - **Audience signals** guide the system. They do not limit who sees the ads. Start with customer lists, converters and custom segments. For B2B, use closed deals, not all leads.
 - **Brand exclusions**: add the own brand when the goal is new demand and a brand Search campaign exists. Report results with and without brand.
 - **Negatives**: campaign-level, Search and Shopping inventory only [Google].
