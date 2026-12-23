@@ -9,6 +9,8 @@ Produce naming rules a team can follow, and the finished names for this account.
 
 `references/google-facts.md` holds dated Google changes. Two affect names: Dynamic Search Ads and standalone Display are both being folded into other campaign types.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Inputs
 
 Required: campaign types in use, markets, product or service lines, keyword match types, and whether this is one business or an agency with several clients.

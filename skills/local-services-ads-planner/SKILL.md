@@ -15,6 +15,8 @@ Read first:
 
 Label claims **[Google]** or **[House]**.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Inputs
 
 Required: country and category, storefront or service area, whether ads already run and where they are managed, weekly or monthly budget, value of a job, and how many leads become jobs.

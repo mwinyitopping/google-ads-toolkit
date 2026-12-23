@@ -14,6 +14,8 @@ Read first:
 
 Label claims **[Google]** or **[House]**.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Inputs
 
 Required: what is sold (rooms, rentals, activities, events, cars), number of properties or items, markets, monthly budget, average booking value, commission paid to booking sites, cancellation rate, and current campaigns.

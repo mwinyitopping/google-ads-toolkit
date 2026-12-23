@@ -16,6 +16,8 @@ Read first:
 
 Label claims in the output: **[Google]** when the facts file supports it, **[House]** for this skill's working rules. If today is more than 60 days after the check date in the facts file, recheck any line the strategy depends on.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Inputs
 
 Required:

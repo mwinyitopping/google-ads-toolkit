@@ -9,6 +9,8 @@ Deliver negatives that are ready to paste, placed at the right level, with a mat
 
 The word lists here are [House] starting points. None of them is safe for every account. A wrong negative blocks good customers without any warning, so check each word against what the client sells.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Inputs
 
 Required: what is advertised, business model, who the customer is, and who is not.

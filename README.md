@@ -21,6 +21,8 @@ Nineteen skills that teach Claude to do the working parts of Google Ads, from th
 
 ## The skills
 
+New here? Start with [Business setup](skills/business-setup/SKILL.md). You describe the business once, and every skill below reads it. [How it works](#describe-your-business-once-optional).
+
 | Stage | Skill | Use it when you want to |
 |-|-|-|
 | **Plan** | [Strategy generator](#strategy-generator) | Plan an account from a business and a budget |
@@ -224,7 +226,7 @@ Claude's help page says skills work on every plan. On a Team or Enterprise plan,
 
 **Only want one skill?** Every skill works alone. Download it here and upload it in the same place. If Claude refuses it there, use Customize, then Skills, then the plus button, then Create skill, then Upload a skill.
 
-[Strategy generator](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/google-ads-strategy-generator.zip) · [Conversion tracking planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/conversion-tracking-planner.zip) · [Audience strategy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/audience-strategy-builder.zip) · [Naming convention builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/campaign-naming-convention-builder.zip) · [RSA copy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/rsa-copy-builder.zip) · [Negative keyword builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/negative-keyword-builder.zip) · [AI Max advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/ai-max-advisor.zip) · [Performance Max builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/performance-max-builder.zip) · [Demand Gen builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/demand-gen-builder.zip) · [Shopping and feed optimizer](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/shopping-feed-optimizer.zip) · [YouTube campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/youtube-campaign-planner.zip) · [App campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/app-campaign-planner.zip) · [Travel campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/travel-campaign-planner.zip) · [Local Services Ads planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/local-services-ads-planner.zip) · [Display & Video 360 planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/display-video-360-planner.zip) · [Smart Bidding advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/smart-bidding-advisor.zip) · [Pacing monitor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/pacing-monitor-setup.zip) · [Account audit](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/google-ads-account-audit.zip) · [Incrementality test planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/incrementality-test-planner.zip)
+[Strategy generator](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/google-ads-strategy-generator.zip) · [Conversion tracking planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/conversion-tracking-planner.zip) · [Audience strategy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/audience-strategy-builder.zip) · [Naming convention builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/campaign-naming-convention-builder.zip) · [RSA copy builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/rsa-copy-builder.zip) · [Negative keyword builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/negative-keyword-builder.zip) · [AI Max advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/ai-max-advisor.zip) · [Performance Max builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/performance-max-builder.zip) · [Demand Gen builder](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/demand-gen-builder.zip) · [Shopping and feed optimizer](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/shopping-feed-optimizer.zip) · [YouTube campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/youtube-campaign-planner.zip) · [App campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/app-campaign-planner.zip) · [Travel campaign planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/travel-campaign-planner.zip) · [Local Services Ads planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/local-services-ads-planner.zip) · [Display & Video 360 planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/display-video-360-planner.zip) · [Smart Bidding advisor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/smart-bidding-advisor.zip) · [Pacing monitor](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/pacing-monitor-setup.zip) · [Account audit](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/google-ads-account-audit.zip) · [Incrementality test planner](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/incrementality-test-planner.zip) · [Business setup](https://github.com/mwinyitopping/google-ads-toolkit/raw/main/downloads/business-setup.zip)
 
 ### In Claude Code
 
@@ -260,6 +262,15 @@ The pacing monitor is different. It is a script you paste into Google Ads yourse
 | Your offer, and proof for each claim | Ads and assets |
 
 Take out names, emails and phone numbers first.
+
+### Describe your business once (optional)
+
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+
+- **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
+- **In Claude Code,** it stays in your folder. Start Claude in that folder.
+
+What you say in the chat wins over the file, and Claude points out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
 
 ### Connect your account (optional)
 
@@ -339,7 +350,7 @@ Google edits its pages often. If a decision depends on a fact and the check date
 
 Found a fact that is out of date? Open an issue with the link to the Google page.
 
-To change a shared fact, edit `shared/`, then run `./sync-references.sh`. After any edit to `skills/` or this page, run `python3 build-zips.py`. Tests need Node 20 or newer and Python 3.9 or newer:
+To change a shared fact, edit `shared/`, then run `./sync-references.sh`. `skills/business-setup` and the line about `about-business.md` in each skill are the same in every toolkit, so change them everywhere or not at all. After any edit to `skills/` or this page, run `python3 build-zips.py`. Tests need Node 20 or newer and Python 3.9 or newer:
 
 ```
 node tests/pacing.test.js
