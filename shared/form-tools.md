@@ -1,6 +1,6 @@
 # Counting form and booking submissions as conversions
 
-How to connect five common tools to Google Ads, LinkedIn Ads and Meta Ads without writing code. Steps come from each company's own pages, or its plugin's published code where stated, read on 23 December 2026. Menus move, so open the link if a name does not match.
+How to connect six common tools to Google Ads, LinkedIn Ads and Meta Ads without writing code. Steps come from each company's own pages, or its plugin's published code where stated, read on 23 December 2026. Menus move, so open the link if a name does not match.
 
 This file is the same in the Google, LinkedIn and Meta toolkits. Change it in all three.
 
@@ -13,6 +13,7 @@ This file is the same in the Google, LinkedIn and Meta toolkits. Change it in al
 | **Calendly** | Through Google Analytics | Thank you page | Built in |
 | **Contact Form 7** | Google's Site Kit plugin, through Analytics | Needs a developer | Meta's WordPress plugin |
 | **WPForms** | Thank you page | Thank you page | Thank you page |
+| **Marketo Engage** | Thank you page. Later stages: built in, if your contract includes it | Thank you page | Thank you page. Later stages: built in, for Facebook Lead Ads only |
 
 Use **one** method for each form on each platform. Two methods at once is the most common cause of double counting.
 
@@ -30,7 +31,7 @@ After a real submission, the tool sends the person to a page nobody else sees. T
 
 | Platform | Where | What to choose |
 |-|-|-|
-| Google Ads | Goals, Summary, **Create conversion action**, then conversions on a website. Choose to set it up with a URL. [Create](https://support.google.com/google-ads/answer/16560108), [URL setup](https://support.google.com/google-ads/answer/12676738) | "URL is" or "URL contains" with your page. Count: **One** for leads. This method needs the Google tag, and cannot be set up through Tag Manager |
+| Google Ads | Goals, Summary, **Create conversion action**, then conversions on a website. Choose to set it up with a URL. [Create](https://support.google.com/google-ads/answer/16560108), [URL setup](https://support.google.com/google-ads/answer/12676738) | "URL contains" with your page. "URL is" needs an exact match, so it misses visits when a tool adds text to the end of the address. Count: **One** for leads. This method needs the Google tag, and cannot be set up through Tag Manager |
 | LinkedIn Ads | Campaign Manager, Account Assets, **Conversions**. [LinkedIn](https://business.linkedin.com/advertise/ads/conversion-tracking) | A page visit conversion with your page. Then add it to each ad set, or nothing is recorded |
 | Meta Ads | Events Manager, Create, **Create Custom Conversion**. [Meta](https://developers.facebook.com/documentation/meta-pixel/implementation/conversion-tracking), [WPForms walkthrough](https://wpforms.com/track-form-submissions-facebook-pixel/) | All URL traffic, with a rule that matches your page |
 
@@ -101,6 +102,28 @@ One thank you page covers all three platforms, and it is the method WPForms desc
 **Watch for a second count.** Two plugins also report WPForms by themselves:
 - **Site Kit**, with Plugin conversion tracking on, sends `submit_lead_form`. Do not make it a second primary conversion next to the thank you page.
 - **Meta pixel for WordPress** sends `Lead`. In version 5.2.2 its code does so when WPForms starts to process the form, before WPForms checks it for errors, so failed attempts can be included. Optimize for the thank you page conversion, not for `Lead`.
+
+## Marketo Engage
+
+**Form submissions, all three platforms.** Use the thank you page.
+
+1. Create the page first. A Marketo landing page must be approved before a form can use it.
+2. **Marketing Activities**, select the form, **Edit Form**, **Form Settings**, **Settings**, then scroll to **Thank You Page**.
+3. Set **Follow Up With** to **Landing Page** and pick it, or to **External URL** and enter the full address. If you use several choices, check the **Default** one too. With **Stay On Page** there is no page to count.
+4. **Finish**, then **Approve and Close**. [Adobe](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/forms/creating-a-form/set-a-form-thank-you-page)
+5. The ad tags must be on the thank you page. For a Marketo landing page: **Edit Draft**, **Landing Page Actions**, **Edit Page Meta Tags**. Paste the platform's own tag into the custom HEAD content, save, and approve the page. If your template already loads the tags, skip this, or they run twice. [Adobe](https://experienceleague.adobe.com/docs/marketo/using/product-docs/demand-generation/landing-pages/landing-page-actions/edit-landing-page-title-and-metadata.html?lang=en)
+6. Create the conversion on each platform, as in the thank you page table.
+
+Must the visitor stay on the page? Then a developer is needed. Ask them to use the form's `onSuccess` event, which runs after a successful submission. `onSubmit` runs before Marketo knows whether it worked. [Adobe](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/javascriptapi/forms-api-reference)
+
+**Google Ads, later stages.** Marketo can send stages of your revenue model, such as qualified lead, to Google. Not every contract includes it, so ask your Adobe account manager. Auto-tagging must be on in Google Ads.
+1. **Admin**, **LaunchPoint**, **New**, **New Service**, **Google AdWords**. Authorize, then choose daily or weekly uploads and first or last click. [Adobe](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/administration/additional-integrations/add-google-adwords-as-a-launchpoint-service)
+2. **Analytics**, open the model, **Edit Draft**, pick a conversion for each stage, then approve the stages. [Adobe](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/reporting/revenue-cycle-analytics/revenue-cycle-models/set-google-adwords-conversions-in-the-revenue-model)
+3. Conversions created from Marketo are switched on for bidding. Keep only one step of the funnel for bidding, and set the others to secondary in Google Ads.
+
+**Meta Ads, later stages.** Marketo can send revenue model stages to Meta, but Adobe describes this only for people who came from **Facebook Lead Ads**, not from a form on your website. [Adobe](https://experienceleague.adobe.com/docs/marketo/using/product-docs/demand-generation/facebook/understanding-facebook-offline-conversions.html?lang=en), [setup](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/facebook/set-up-facebook-offline-conversions)
+
+**LinkedIn Ads, later stages.** Adobe's list of ad connections shows audiences for LinkedIn, not conversions. [Adobe](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/ad-network-integrations/understanding-ad-network-integrations)
 
 ## Check that one submission counts once
 

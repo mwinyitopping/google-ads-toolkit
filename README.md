@@ -59,7 +59,7 @@ New here? Start with [Business setup](skills/business-setup/SKILL.md). You descr
 
 > **Ask:** We sell software with a 90 day sales cycle and use Salesforce. What should Google Ads optimize for?
 
-**You get** a map from click to money, which action to bid on, count and value settings, CRM import steps and a test sheet. It also has [setup steps for form tools](shared/form-tools.md): HubSpot, Typeform, Calendly, Contact Form 7 and WPForms.
+**You get** a map from click to money, which action to bid on, count and value settings, CRM import steps and a test sheet. It also has [setup steps for form tools](shared/form-tools.md): HubSpot, Typeform, Calendly, Contact Form 7, WPForms and Marketo Engage.
 
 [Read the skill](skills/conversion-tracking-planner/SKILL.md)
 
