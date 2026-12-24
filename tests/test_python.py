@@ -206,6 +206,11 @@ class Package(unittest.TestCase):
             for name in re.findall(r"(?:references|scripts)/[\w.-]+\.(?:md|py|js)", text):
                 self.assertTrue((skill.parent / name).exists(), f"{skill}: {name}")
 
+    def test_campaign_id_page(self):
+        text = (ROOT / "shared/campaign-id.md").read_text(encoding="utf-8")
+        for name in ("conversion-tracking-planner", "campaign-naming-convention-builder"):
+            self.assertEqual((ROOT / "skills" / name / "references/campaign-id.md").read_text(encoding="utf-8"), text, name)
+
     def test_form_tools_copy_and_sources(self):
         """The guide sits in the tracking skill, and its links are the tools' and platforms' own pages."""
         import re

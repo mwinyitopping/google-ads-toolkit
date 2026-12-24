@@ -91,6 +91,10 @@ Asset group:  Product or audience | Theme
 
 Examples: `ReadyToBuy | Pricing`, `Problem | Slow Reporting`, `Footwear | Trail`. Add the match type only if ad groups are split by match type.
 
+### Campaign IDs
+
+If the same idea runs in several channels, give it one ID and put it last: `ReadyToBuy | Pricing | idea014`. The campaign name stays as it is. `references/campaign-id.md` has the link, form and CRM steps. Offer it when they ask which idea brings customers, not every time.
+
 ## Experiments
 
 ```

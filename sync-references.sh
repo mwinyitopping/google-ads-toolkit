@@ -25,3 +25,6 @@ for name in performance-max-builder demand-gen-builder app-campaign-planner; do
   cp shared/check_assets.py "skills/$name/scripts/"
 done
 cp shared/form-tools.md skills/conversion-tracking-planner/references/
+for name in conversion-tracking-planner campaign-naming-convention-builder; do
+  cp shared/campaign-id.md "skills/$name/references/"
+done

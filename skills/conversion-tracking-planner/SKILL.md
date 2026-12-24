@@ -12,6 +12,7 @@ Read first:
 - `references/google-facts.md`, section 5, for import limits and attribution
 - `references/business-models.md` for B2C and B2B differences
 - `references/form-tools.md` when leads or bookings come through HubSpot, Typeform, Calendly, Contact Form 7, WPForms, Marketo Engage or another form tool
+- `references/campaign-id.md` when they want to see which campaign idea, across channels, brought a lead or a sale
 
 Label claims **[Google]** or **[House]**.
 
