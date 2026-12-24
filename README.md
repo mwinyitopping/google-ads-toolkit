@@ -75,7 +75,7 @@ New here? Start with [Business setup](skills/business-setup/SKILL.md). You descr
 
 > **Ask:** Here are my 14 campaign names. Standardize them.
 
-**You get** naming rules, the finished names for campaigns, ad groups and experiments, a map from old to new, and a list of what may break when you rename.
+**You get** naming rules, the finished names for campaigns, ad groups and experiments, a map from old to new, and a list of what may break when you rename. It can also give each idea [one ID](shared/campaign-id.md) for the ad, the link, the form and the CRM.
 
 [Read the skill](skills/campaign-naming-convention-builder/SKILL.md)
 
@@ -323,7 +323,7 @@ Take out names, emails and phone numbers first.
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
@@ -412,7 +412,7 @@ Campaign names use the same format as [meta-ads-toolkit](https://github.com/mwin
 
 Found a fact that is out of date? Open an issue with the link to the Google page.
 
-To change a shared fact, edit `shared/`, then run `./sync-references.sh`. `skills/business-setup` and the line about `about-business.md` in each skill are the same in every toolkit, so change them everywhere or not at all. After any edit to `skills/` or this page, run `python3 build-zips.py`. Tests need Node 20 or newer and Python 3.9 or newer:
+To change a shared fact, edit `shared/`, then run `./sync-references.sh`. `skills/business-setup`, `shared/campaign-id.md` and the line about `about-business.md` in each skill are the same in every toolkit, so change them everywhere or not at all. After any edit to `skills/` or this page, run `python3 build-zips.py`. Tests need Node 20 or newer and Python 3.9 or newer:
 
 ```
 node tests/pacing.test.js
