@@ -1,7 +1,7 @@
 {
   "name": "google-ads-toolkit",
   "owner": { "name": "Mwinyi Topping" },
-  "description": "Nineteen Claude skills to plan, build, run and check Google Ads, for B2C and B2B.",
+  "description": "Nineteen skills to plan, build, run and check Google Ads, for B2C and B2B.",
   "plugins": [
     {
       "name": "google-ads-toolkit",

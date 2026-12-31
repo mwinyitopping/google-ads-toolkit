@@ -1,4 +1,4 @@
-![Google Ads Toolkit: nineteen Claude skills to plan, build, run and check Google Ads](assets/banner.png)
+![Google Ads Toolkit: nineteen skills to plan, build, run and check Google Ads](assets/banner.png)
 
 <p align="center">
   <a href="#the-skills">Skills</a> ·
@@ -12,7 +12,7 @@
 
 # Google Ads Toolkit
 
-Nineteen skills that teach Claude to do the working parts of Google Ads, from the budget split to the holdout test. They cover Search, AI Max, Performance Max, Demand Gen, Shopping, YouTube, App and travel campaigns, Local Services Ads and Display & Video 360. Each one asks for the account's own numbers and returns something you can use, with the math shown.
+Nineteen skills that teach your AI assistant to do the working parts of Google Ads, from the budget split to the holdout test. They cover Search, AI Max, Performance Max, Demand Gen, Shopping, YouTube, App and travel campaigns, Local Services Ads and Display & Video 360. Each one asks for the account's own numbers and returns something you can use, with the math shown. They work in Claude, Codex, Copilot and Gemini.
 
 - **For B2C and B2B.** A store, a local service and a company with a six month sales cycle get different advice, not the same template.
 - **Sourced.** Google's rules link to Google's own pages, checked in December 2026, with the changes dated 2027.
@@ -211,6 +211,8 @@ New here? Start with [Business setup](skills/business-setup/SKILL.md). You descr
 
 You do not write code. You install it once, then ask questions in plain words.
 
+Pick your app: [Claude](#in-the-claude-app-web-or-desktop), [Claude Code](#in-claude-code), or [Codex, Copilot and Gemini](#in-codex-microsoft-copilot-or-gemini).
+
 ### In the Claude app (web or desktop)
 
 Nothing to install on your computer.
@@ -306,7 +308,7 @@ Most of these skills are written advice and need no code. Six come with a small 
 | Shopping and feed optimizer | Finds missing or broken fields in a product feed |
 | Incrementality test planner | Works out the lift from a test |
 
-Claude runs them for you. In the app they run on Claude's side. They work only on the files you give them, need nothing else installed, and never go online.
+Your AI app runs them for you. In the Claude app they run on Claude's side. They work only on the files you give them, need nothing else installed, and never go online.
 
 The pacing monitor is different. It is a script you paste into Google Ads yourself, and it changes a budget only after a person ticks the row.
 
@@ -323,12 +325,12 @@ Take out names, emails and phone numbers first.
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+Ask: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
 
-What you say in the chat wins over the file, and Claude points out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
+What you say in the chat wins over the file, and the skills point out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
 
 ### Connect your account (optional)
 
